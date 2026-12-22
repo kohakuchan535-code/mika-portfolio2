@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Antique Cafe</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Noto+Serif+JP:wght@400;500;600&family=Zen+Antique&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Lora:ital,wght@0,400..700;1,400..700&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="css/reset.css" />
+        <link rel="stylesheet" href="css/style.css" />
+        <link rel="icon" type="image/webp" href="img/favicon.webp" />
+        <script src="js/script.js" defer></script>
+    </head>
+    <body>
+        <!-- main始まり-------------------------------------------------------------- -->
+        <main>
+            <header class="site-header">
+                <h1 class="header-logo">
+                    <a href="#">
+                        <img
+                            src="img/antique_cafe_header_logo_retro.webp"
+                            alt="アンティークカフェロゴ"
+                        />
+                    </a>
+                </h1>
+
+                <!-- ハンバーガーボタン -->
+                <button
+                    class="menu-button"
+                    id="menuButton"
+                    aria-label="メニューを開く"
+                    aria-expanded="false"
+                    aria-controls="siteNav"
+                >
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <!-- ナビゲーション -->
+                <nav id="siteNav">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#menu">Menu</a></li>
+                        <li><a href="index.html#access">Access</a></li>
+                        <li>
+                            <a href="reservation.html" class="btn"
+                                >Reservation</a
+                            >
+                        </li>
+                    </ul>
+                </nav>
+            </header>
+
+            <div class="hero">
+                <h2>アンティークの世界へようこそ</h2>
+                <section class="sab-hero">
+                    <div class="sab-left">
+                        <p>
+                            日常から離れ欧米の中で<br />コーヒーやデザートはいかがですか
+                        </p>
+                        <a href="#">
+                            <img
+                                src="img/antique_cafe_coffee_menu.webp"
+                                alt="コーヒーメニュー"
+                        /></a>
+                    </div>
+
+                    <div class="sab-rigth">
+                        <p>お洒落な店内写真</p>
+                        <a href="#"
+                            ><img
+                                src="img/antique_cafe_interior.webp"
+                                alt="店内写真"
+                        /></a>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Menuセクション ------------------------------------------------------------------------------------------------------------------->
+
+            <section class="menu" id="menu">
+                <h2 class="food-title">Food Menu</h2>
+                <div class="cofee">
+                    <div class="cofee-left">
+                        <a href="#"
+                            ><img
+                                src="img/parfait_vintage_background.webp"
+                                alt="苺パフェ"
+                        /></a>
+                        <div class="price">
+                            <h3>さがほのか苺を使用しています。</h3>
+                            <p>苺パフェ　1,350円（税込み）</p>
+                        </div>
+                    </div>
+
+                    <div class="cofee-rigft">
+                        <div class="cofee-item top-item">
+                            <a href="#"
+                                ><img
+                                    src="img/cheesecake.webp"
+                                    alt="チーズケーキ"
+                            /></a>
+                            <div class="price">
+                                <h3>季節のチーズケーキもあります。</h3>
+                                <p>チーズケーキ　700円（税込み）</p>
+                            </div>
+                        </div>
+
+                        <div class="cofee-item top-item">
+                            <a href="#"
+                                ><img
+                                    src="img/pasta_carbonara_vintage.webp"
+                                    alt="カルボナーラ"
+                            /></a>
+                            <div class="price">
+                                <h3>月替わりパスタもあります。</h3>
+                                <p>カルボナーラ　1,100円（税込み）</p>
+                            </div>
+                        </div>
+
+                        <div class="cofee-item">
+                            <a href="#"
+                                ><img
+                                    src="img/vintage_cafe_salad.webp"
+                                    alt="サラダ"
+                            /></a>
+                            <div class="price">
+                                <h3>地元の新鮮な野菜を使用しています。</h3>
+                                <p>ミックスサラダ　980円（税込み）</p>
+                            </div>
+                        </div>
+                        <div class="cofee-item">
+                            <a href="#"
+                                ><img
+                                    src="img/vintage_cafe_sandwich.webp"
+                                    alt="サンドイッチ"
+                            /></a>
+
+                            <div class="price">
+                                <h3>地元養鶏場の卵を使用しています。</h3>
+                                <p>ミックスサンド　1,300円（税込み）</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- menu　セクション終わり -->
+
+        <!-- footer開始 -->
+        <footer>
+            <div class="inner-flex">
+                <!-- 地図・住所 -->
+                <div class="map-address" id="access">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2915.0125976647755!2d141.35050170000002!3d43.06220260000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5f0b299dcb4203c1%3A0x341f53369965a904!2z44CSMDYwLTAwMDEg5YyX5rW36YGT5pyt5bmM5biC5Lit5aSu5Yy65YyX77yR5p2h6KW_77yU5LiB55uu77yS4oiS77yR77ySIOWMlzHmnaHjgqLjg43jg4Pjgq_jgrnjg5Pjg6s!5e0!3m2!1sja!2sjp!4v1793529363293!5m2!1sja!2sjp"
+                        width="300"
+                        height="300"
+                        style="border: 0"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                    >
+                    </iframe>
+
+                    <div class="address">
+                        <p>
+                            〒060-0001<br />
+                            北海道札幌市中央区 北1条アンティーク通り<br />
+                            Antique Building 1F
+                        </p>
+                        <p>TEL：011-123-4567</p>
+                    </div>
+                </div>
+
+                <!-- 営業時間 -->
+                <div class="footer-center">
+                    <div class="footer-item time">
+                        <p>OPEN 10:00~20:00</p>
+                        <p>定休日　水曜日</p>
+                    </div>
+                </div>
+
+                <!-- フッターナビ -->
+                <div class="footer-ander">
+                    <div class="footer-item">
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="index.html#menu">Menu</a></li>
+                            <li><a href="index.html#access">Access</a></li>
+                            <li><a href="reservation.html">Reservation</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <hr />
+
+            <hr />
+
+            <!-- ポートフォリオへ戻るボタン -->
+            <div class="portfolio-back">
+                <a href="../index.html#works">
+                    <span class="back-arrow">←</span>
+                    MIKA'S PORTFOLIO
+                    <span class="back-caption">ポートフォリオへ戻る</span>
+                </a>
+            </div>
+            <div class="copyright">
+                <p><small>&copy;2026 Antique cafe</small></p>
+            </div>
+        </footer>
+    </body>
+</html>

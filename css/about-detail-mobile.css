@@ -1,0 +1,495 @@
+/* =========================
+   About 詳細ページ
+   MOBILE FIRST
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #080303;
+    color: #fff0dc;
+    font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+}
+
+/* ヘッダー */
+.detail-header {
+    width: 100%;
+    min-height: 65px;
+    padding: 12px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #160403;
+    border-bottom: 2px solid #c99b42;
+    position: relative;
+    z-index: 100;
+}
+
+.detail-logo {
+    color: #e5bd55;
+    font-family: Georgia, serif;
+    font-size: clamp(17px, 4vw, 23px);
+    text-decoration: none;
+}
+
+/* 簪風ハンバーガーメニュー */
+.menu-button {
+    position: relative;
+    transform: translateY(5px);
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    cursor: pointer;
+    z-index: 300;
+}
+
+.menu-button span {
+    position: relative;
+    display: block;
+    width: 20px;
+    height: 1.5px;
+    background: #e8c477;
+    transition:
+        transform 0.45s ease,
+        opacity 0.35s ease,
+        box-shadow 0.4s ease;
+}
+
+/* 花の飾り */
+.menu-button span::after {
+    content: "✿";
+    position: absolute;
+    right: -15px;
+    top: -9px;
+    color: #e9a0b5;
+    font-size: 13px;
+    line-height: 1;
+    transition:
+        transform 0.45s ease,
+        color 0.4s ease;
+}
+
+/* マウスを乗せたとき */
+.menu-button:hover span {
+    box-shadow: 0 0 8px #e8c477;
+}
+
+.menu-button:hover span::after {
+    color: #ffb6cf;
+    transform: rotate(45deg) scale(1.2);
+}
+
+/* メニューを開いたとき */
+.menu-button[aria-expanded="true"] span:nth-child(1) {
+    transform: translateY(7.5px) rotate(45deg);
+}
+
+.menu-button[aria-expanded="true"] span:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-button[aria-expanded="true"] span:nth-child(3) {
+    transform: translateY(-7.5px) rotate(-45deg);
+}
+
+.menu-button[aria-expanded="true"] span::after {
+    transform: rotate(90deg);
+}
+
+/* ナビゲーション */
+.header-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 100%;
+    padding: 15px;
+    background: #160403;
+    border-bottom: 2px solid #c99b42;
+    flex-direction: column;
+    gap: 18px;
+    text-align: center;
+}
+
+.header-nav.open {
+    display: flex;
+    z-index: 200;
+}
+.header-nav a {
+    color: #f2d16b;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+/* メイン */
+.detail-main {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    background-color: #100503;
+
+    /* 背景の縦横比を維持 */
+    background-image: url("../images/about_background_mobile.webp");
+    background-position: center 530px !important;
+    background-size: 100% auto;
+    background-repeat: no-repeat;
+}
+
+/* 内容 */
+.detail-content {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 45px 8% 35px;
+    position: relative;
+    z-index: 2;
+}
+
+/* タイトル */
+.detail-main h1 {
+    margin: 0;
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 12vw, 62px);
+    font-style: italic;
+    color: #f5cf61;
+    text-shadow: 0 2px 8px #3b1000;
+}
+
+.detail-subtitle {
+    margin: 0 0 35px;
+    text-align: center;
+    font-size: 20px;
+    color: #f5d879;
+}
+
+/* 見出し */
+.detail-main h2 {
+    margin: 25px 0 18px;
+    text-align: center;
+    color: #f5d16b;
+    font-size: clamp(21px, 6vw, 27px);
+    text-shadow: 0 2px 5px #000;
+}
+
+/* プロフィール */
+.profile-section dl {
+    display: grid;
+    grid-template-columns: 85px minmax(0, 1fr);
+    margin: 0;
+    background: rgba(15, 3, 2, 0.72);
+    font-size: clamp(13px, 3.6vw, 16px);
+}
+
+.profile-section dt,
+.profile-section dd {
+    margin: 0;
+    padding: 12px 8px;
+    border-top: 1px solid #c99b42;
+    border-bottom: 1px solid #c99b42;
+    line-height: 1.8;
+}
+
+.profile-section dt {
+    text-align: center;
+    font-weight: bold;
+    color: #f5d16b;
+    background: rgba(100, 20, 10, 0.7);
+}
+
+.profile-section dd {
+    color: #fff0dc;
+    overflow-wrap: anywhere;
+}
+
+/* 制作・活動 */
+.detail-main p:not(.detail-subtitle) {
+    margin: 0 auto 18px;
+    font-size: clamp(14px, 3.8vw, 17px);
+    line-height: 1.9;
+    text-align: center;
+    text-shadow: 0 1px 5px #000;
+}
+
+.creation-section,
+.future-section {
+    margin-top: 28px;
+}
+
+/* 戻るボタン */
+.back-button {
+    display: block;
+    width: min(100%, 280px);
+    margin: 35px auto 0;
+    padding: 13px 15px;
+    color: #f7dc83;
+    background: #650d12;
+    border: 2px solid #e2b84e;
+    border-radius: 40px;
+    text-decoration: none;
+    text-align: center;
+    font-size: 18px;
+    box-shadow: 0 0 12px rgba(220, 153, 43, 0.4);
+    transition:
+        transform 0.3s,
+        box-shadow 0.3s,
+        background 0.3s;
+}
+
+.back-button:hover {
+    transform: translateY(-4px);
+    background: #8a1719;
+    box-shadow: 0 0 20px rgba(255, 195, 70, 0.7);
+}
+
+.back-button:active {
+    transform: scale(0.96);
+}
+
+/* 花びら */
+.petal-container {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 3;
+}
+
+.petal {
+    position: absolute;
+    top: -70px;
+    width: clamp(24px, 7vw, 42px);
+    height: auto;
+    object-fit: contain;
+    animation: petal-fall 18s linear infinite;
+}
+
+.petal-one {
+    left: 12%;
+}
+
+.petal-two {
+    left: 55%;
+    animation-duration: 21s;
+}
+
+.petal-three {
+    left: 82%;
+    animation-duration: 19s;
+}
+
+@keyframes petal-fall {
+    0% {
+        transform: translate3d(0, -60px, 0) rotate(0deg);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 0.9;
+    }
+
+    50% {
+        transform: translate3d(35px, 50vh, 0) rotate(180deg);
+    }
+
+    90% {
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: translate3d(-25px, 110vh, 0) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* 動きを減らす設定 */
+@media (prefers-reduced-motion: reduce) {
+    .petal {
+        animation: none;
+        display: none;
+    }
+}
+
+/* 文字を読みやすくする背景パネル */
+.profile-section,
+.creation-section,
+.future-section {
+    background: rgba(15, 3, 2, 0.78);
+    border: 1px solid rgba(201, 155, 66, 0.75);
+    border-radius: 12px;
+    padding: 12px 16px 18px;
+    margin-top: 28px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+}
+
+.detail-main p:not(.detail-subtitle) {
+    text-shadow: 0 2px 5px #000;
+}
+
+/* =========================
+   スマホ版 調整
+========================= */
+@media screen and (max-width: 768px) {
+    /* メインの余白 */
+    .detail-content {
+        padding: 28px 5% 25px;
+    }
+
+    /* タイトル */
+    .detail-main h1 {
+        font-size: clamp(34px, 9vw, 46px);
+    }
+
+    .detail-subtitle {
+        font-size: 16px;
+        margin-bottom: 22px;
+    }
+
+    /* 各パネル */
+    .profile-section,
+    .creation-section,
+    .future-section {
+        padding: 8px 11px 12px;
+        margin-top: 18px;
+        border-radius: 9px;
+    }
+
+    /* プロフィール枠：横長に */
+    .profile-section {
+        width: calc(100% + 10vw);
+        margin-left: -5vw;
+        margin-right: 0;
+        padding: 7px 9px 9px;
+    }
+
+    .profile-section h2 {
+        font-size: 16px;
+        margin: 8px 0 7px;
+    }
+
+    /* プロフィール表 */
+    .profile-section dl {
+        grid-template-columns: 56px minmax(0, 1fr);
+        font-size: 11px;
+    }
+
+    .profile-section dt,
+    .profile-section dd {
+        padding: 4px 5px;
+        line-height: 1.4;
+    }
+
+    /* その他の見出し */
+    .detail-main h2 {
+        font-size: 19px;
+        margin: 15px 0 11px;
+    }
+
+    /* 制作・活動の文章 */
+    .detail-main p:not(.detail-subtitle) {
+        font-size: 13px;
+        line-height: 1.75;
+        margin: 0 auto 12px;
+        text-align: left;
+    }
+
+    /* 一覧に戻るボタン */
+    .back-button {
+        width: 120px;
+        padding: 6px 5px;
+        margin: 18px auto 0;
+        font-size: 12px;
+        border-width: 1px;
+        box-shadow: 0 0 6px rgba(220, 153, 43, 0.25);
+    }
+}
+
+/* =========================
+   一覧に戻るボタン 桜の演出
+========================= */
+.back-button {
+    position: relative;
+    overflow: visible;
+}
+
+.back-button::after {
+    content: "✿";
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%) scale(0.5);
+    color: #ffb6cf;
+    font-size: 15px;
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+.back-button:hover::after {
+    opacity: 1;
+    transform: translateY(-50%) scale(1.2) rotate(20deg);
+}
+
+/* =====================================
+   スマホ版 About：文字だけの登場アニメーション
+===================================== */
+@media screen and (max-width: 768px) {
+    .profile-section h2,
+    .profile-section dl,
+    .creation-section h2,
+    .creation-section p,
+    .future-section h2,
+    .future-section p {
+        opacity: 0;
+        animation: aboutMobileTextIn 1s ease-out forwards;
+    }
+
+    .profile-section h2 {
+        animation-delay: 0.2s;
+    }
+
+    .profile-section dl {
+        animation-delay: 0.4s;
+    }
+
+    .creation-section h2 {
+        animation-delay: 0.6s;
+    }
+
+    .creation-section p {
+        animation-delay: 0.8s;
+    }
+
+    .future-section h2 {
+        animation-delay: 1s;
+    }
+
+    .future-section p {
+        animation-delay: 1.2s;
+    }
+}
+
+@keyframes aboutMobileTextIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

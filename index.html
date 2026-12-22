@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>MIKA'S PORTFOLIO</title>
+        <link rel="stylesheet" href="css/reset.css" />
+        <link rel="stylesheet" href="css/style.css" />
+        <link rel="icon" type="image/webp" href="images/favicon.webp" />
+    </head>
+
+    <body>
+        <div class="petals">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <!-- ヘッダー -->
+        <header class="site-header">
+            <div class="header-inner">
+                <div class="header-logo">
+                    <img
+                        src="images/mikas_portfolio_logo_header.webp"
+                        alt="MIKA'S PORTFOLIO"
+                    />
+                </div>
+
+                <!-- ハンバーガーボタン -->
+                <button
+                    class="menu-button"
+                    id="menuButton"
+                    aria-label="メニューを開く"
+                    aria-expanded="false"
+                >
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <!-- ナビゲーション -->
+                <nav class="header-nav" id="headerNav">
+                    <a href="#home">Home</a>
+                    <span class="nav-line"></span>
+                    <a href="#about">About</a>
+                    <span class="nav-line"></span>
+                    <a href="#works">Works</a>
+                    <span class="nav-line"></span>
+                    <a href="#skill">Skill</a>
+                    <span class="nav-line"></span>
+                    <a href="#contact">Contact</a>
+                </nav>
+            </div>
+        </header>
+
+        <!-- メインコンテンツ -->
+        <main>
+            <div class="hero-about-wrap">
+                <!-- Hero -->
+                <section class="hero" id="home">
+                    <div class="hero-title">
+                        <img
+                            src="images/hero-title-logo.webp"
+                            alt="MIKA'S PORTFOLIO"
+                        />
+                    </div>
+
+                    <div class="hero-moon">
+                        <img src="images/hero-moon.webp" alt="" />
+                    </div>
+
+                    <div class="hero-illustration">
+                        <img
+                            src="images/heroイラスト.webp"
+                            alt="着物姿の女性"
+                        />
+                    </div>
+
+                    <div class="hero-frame"></div>
+                </section>
+
+                <!-- About -->
+                <section class="about-section" id="about">
+                    <div class="about-inner">
+                        <!-- 左側：About・自己紹介 -->
+                        <!-- 左側：About・自己紹介 -->
+                        <div class="about-left-content">
+                            <img
+                                src="images/about-text.webp"
+                                alt="About 私について"
+                                class="about-text"
+                            />
+
+                            <a href="about-detail.html" class="about-more">
+                                もっと見る
+                            </a>
+                        </div>
+
+                        <!-- 右側：花と窓辺の画像 -->
+                        <img
+                            src="images/about-right-panel.webp"
+                            alt="花を浮かべた器と窓辺"
+                            class="about-right-panel"
+                        />
+                        <!-- くし形簪（PC版のみ表示） -->
+                        <img
+                            src="images/about-kushi-kanzashi.webp"
+                            alt="くし形簪"
+                            class="about-kushi-kanzashi"
+                        />
+                    </div>
+                </section>
+            </div>
+
+            <!-- Works -->
+            <section id="works" class="works-section">
+                <div class="works-inner">
+                    <!-- Worksタイトル -->
+                    <img
+                        src="images/works-title.webp"
+                        alt="Works"
+                        class="works-title"
+                    />
+                    <!-- 作品一覧 -->
+                    <div class="works-grid">
+                        <!-- 1段目：Webサイト制作 -->
+                        <!-- 1段目：Webサイト制作 -->
+                        <a href="./antique-cafe/index.html" class="works-item">
+                            <img
+                                src="images/works-bg.webp"
+                                alt="Webサイト制作"
+                            />
+                            <p class="works-caption">Web Design</p>
+                        </a>
+                        <!-- 1段目：POP制作 -->
+                        <a href="pop-detail.html" class="works-item">
+                            <img src="images/works-pop.webp" alt="POP制作" />
+                            <p class="works-caption">POP制作</p>
+                        </a>
+
+                        <!-- 2段目：Coming Soon -->
+                        <div class="works-item">
+                            <img
+                                src="images/works-bg1.webp"
+                                alt="Coming Soon"
+                            />
+                            <p class="works-caption">制作中</p>
+                        </div>
+
+                        <div class="works-item">
+                            <img
+                                src="images/works-bg1.webp"
+                                alt="Coming Soon"
+                            />
+                            <p class="works-caption">制作中</p>
+                        </div>
+                    </div>
+                    <!-- works-grid ここで閉じる -->
+
+                    <!-- See all -->
+                    <a href="#" class="works-see-all">See all</a>
+                </div>
+            </section>
+
+            <!-- Skill -->
+
+            <section id="skill" class="skill-section">
+                <img
+                    src="images/skill-rose.webp"
+                    alt=""
+                    class="skill-rose skill-rose-left"
+                />
+                <img
+                    src="images/skill-rose.webp"
+                    alt=""
+                    class="skill-rose skill-rose-right"
+                />
+                <div class="skill-inner">
+                    <!-- Skillロゴ -->
+                    <div class="skill-heading">
+                        <h2>Skill</h2>
+                        <p>できること</p>
+                    </div>
+
+                    <!-- スキルカード -->
+                    <div class="skill-grid">
+                        <img
+                            src="images/skill_illustration.webp"
+                            alt="Illustration イラスト"
+                        />
+                        <img src="images/Design.webp" alt="Design デザイン" />
+                        <img
+                            src="images/Coding.webp"
+                            alt="Coding コーディング"
+                        />
+                        <img
+                            src="images/Photography.webp"
+                            alt="Photography 写真"
+                        />
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact -->
+            <section id="contact" class="contact-section">
+                <div class="contact-inner">
+                    <div class="contact-visual">
+                        <div class="oiran-animation">
+                            <img
+                                src="images/oiran-base-no-arm.webp"
+                                alt="花魁"
+                                class="oiran-base"
+                            />
+                            <img
+                                src="images/oiran-kanzashi.webp"
+                                alt=""
+                                class="oiran-kanzashi"
+                            />
+                        </div>
+                    </div>
+
+                    <div class="contact-content">
+                        <img
+                            src="images/contact-logo-transparent.webp"
+                            alt="Contact"
+                            class="contact-logo"
+                        />
+                        <p>
+                            お仕事のご相談・<br />
+                            お問い合わせは<br />
+                            こちらから
+                        </p>
+                    </div>
+
+                    <a href="contact-detail.html" class="contact-button">
+                        お問い合わせ
+                    </a>
+                </div>
+            </section>
+        </main>
+
+        <!-- フッター -->
+
+        <!-- フッター -->
+        <footer class="site-footer">
+            <div class="footer-inner">
+                <img
+                    src="images/mikas_portfolio_logo_header.webp"
+                    alt="MIKA'S PORTFOLIO"
+                    class="footer-logo"
+                />
+
+                <div class="footer-info">
+                    <p class="footer-title">MIKA’S CREATIVE WORKS</p>
+
+                    <p class="footer-category">
+                        Illustration / Graphic Design / POP Design
+                    </p>
+
+                    <p class="footer-message">
+                        ほっこりからキラキラまで、心に残るデザインを。
+                    </p>
+                </div>
+
+                <nav class="footer-nav" aria-label="フッターナビゲーション">
+                    <a href="index.html">HOME</a>
+                    <a href="#about">ABOUT</a>
+                    <a href="#works">WORKS</a>
+                    <a href="#skill">SKILL</a>
+                    <a href="#contact">CONTACT</a>
+                </nav>
+
+                <p class="footer-copy">© 2026 MIKA'S PORTFOLIO</p>
+            </div>
+        </footer>
+
+        <script src="js/script.js"></script>
+    </body>
+</html>

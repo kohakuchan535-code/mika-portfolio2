@@ -1,0 +1,604 @@
+/* =====================================
+   About detail PC design
+   PC版のみ：769px以上
+===================================== */
+
+@media screen and (min-width: 769px) {
+    /* ページ全体 */
+    body {
+        margin: 0;
+        background: #080303;
+        color: #fff0c2;
+    }
+
+    /* ヘッダー */
+    .detail-header {
+        height: 82px;
+        box-sizing: border-box;
+    }
+
+    /* メイン */
+    .detail-main {
+        min-height: calc(100svh - 82px);
+        height: calc(100svh - 82px);
+        box-sizing: border-box;
+        background-color: #080303 !important;
+        background-image: none !important;
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+    }
+
+    /* コンテンツ全体 */
+    .detail-content {
+        width: 100%;
+        max-width: 1500px;
+        height: 100%;
+        margin: 0 auto;
+        padding: 12px 35px 15px;
+        box-sizing: border-box;
+
+        display: grid;
+        grid-template-rows: auto auto 1fr auto;
+        justify-items: center;
+        align-items: center;
+        gap: 5px;
+    }
+
+    /* Aboutタイトル */
+    .detail-content > h1 {
+        margin: 0;
+        color: #e9bd60;
+        font-size: clamp(42px, 4vw, 62px);
+        line-height: 1.1;
+        text-align: center;
+    }
+
+    .detail-subtitle {
+        margin: 0 0 5px;
+        color: #e9bd60;
+        font-size: clamp(17px, 1.5vw, 23px);
+        text-align: center;
+    }
+
+    /* 左右のケース */
+    .rose-layout {
+        width: 100%;
+        height: 100%;
+        min-height: 0;
+
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        justify-items: center;
+        align-items: center;
+        gap: clamp(15px, 3vw, 45px);
+    }
+
+    /* ケース1個分 */
+    /* ケース1個分 */
+    .rose-card {
+        position: relative;
+        width: min(42vw, 560px);
+        height: min(68vh, 620px);
+        aspect-ratio: 1142 / 1377;
+        max-width: 100%;
+        max-height: 100%;
+        margin: 0 auto;
+    }
+    /* ケース画像 */
+    .rose-frame {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    /* ケース内の文字エリア */
+    .rose-text {
+        position: absolute;
+
+        /* ケース内側の黒い部分に合わせる */
+        top: 29%;
+        left: 19%;
+        width: 62%;
+        height: 51%;
+
+        box-sizing: border-box;
+        padding: 5px 8px;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: stretch;
+
+        color: #fff0c2;
+        text-align: center;
+
+        /* スクロールバーを出さず、ケース内に収める */
+        overflow: hidden;
+    }
+
+    /* 各見出し */
+    .rose-text h2 {
+        color: #e9bd60;
+        font-size: clamp(15px, 1.3vw, 21px);
+        line-height: 1.3;
+        letter-spacing: 1px;
+        margin: 0 0 10px;
+        text-align: center;
+    }
+
+    /* 本文 */
+    .rose-text p {
+        color: #fff0c2;
+        font-size: clamp(11px, 0.95vw, 14px);
+        line-height: 1.65;
+        margin: 0 0 10px;
+        text-align: center;
+        overflow-wrap: anywhere;
+    }
+
+    /* プロフィール */
+    .profile-section {
+        width: 100%;
+    }
+
+    .profile-section dl {
+        display: grid;
+        grid-template-columns: 65px minmax(0, 1fr);
+        gap: 7px 8px;
+        margin: 0;
+        text-align: left;
+        font-size: clamp(11px, 0.9vw, 14px);
+        line-height: 1.55;
+    }
+
+    .profile-section dt {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #e9bd60;
+        font-weight: bold;
+        background: rgba(105, 20, 13, 0.85);
+        padding: 5px 2px;
+    }
+
+    .profile-section dd {
+        display: flex;
+        align-items: center;
+        margin: 0;
+        padding: 5px 4px;
+        border-bottom: 1px solid rgba(220, 174, 83, 0.65);
+    }
+
+    /* 右側：制作について */
+    .activity-card .creation-section {
+        margin: 0 0 12px;
+        padding: 8px 5px;
+        border: 1px solid rgba(220, 174, 83, 0.8);
+        border-radius: 14px;
+        background: rgba(15, 3, 2, 0.88);
+    }
+
+    /* 右側：今後の活動 */
+    .activity-card .future-section {
+        margin: 0;
+        padding: 8px 5px;
+        border: 1px solid rgba(220, 174, 83, 0.8);
+        border-radius: 14px;
+        background: rgba(15, 3, 2, 0.88);
+    }
+
+    .activity-card .creation-section h2,
+    .activity-card .future-section h2 {
+        margin-bottom: 7px;
+    }
+
+    .activity-card .creation-section p:last-child,
+    .activity-card .future-section p:last-child {
+        margin-bottom: 0;
+    }
+
+    /* 戻るボタン */
+    .back-button {
+        display: inline-block;
+        margin: 8px auto 0;
+        padding: 10px 30px;
+
+        color: #fff0c2;
+        font-size: 16px;
+        text-decoration: none;
+
+        background: #74120f;
+        border: 2px solid #e9bd60;
+        border-radius: 40px;
+
+        box-shadow: 0 0 12px rgba(230, 174, 64, 0.3);
+        transition: 0.3s ease;
+    }
+
+    .back-button:hover {
+        color: #fff8dc;
+        background: #a52a20;
+        box-shadow: 0 0 18px rgba(255, 210, 100, 0.7);
+    }
+
+    /* 花びらは表示を維持 */
+    .petal-container {
+        pointer-events: none;
+    }
+}
+
+/* =====================================
+   画面の高さが低いPC用の調整
+===================================== */
+
+@media screen and (min-width: 769px) and (max-height: 800px) {
+    .detail-content {
+        padding-top: 5px;
+        padding-bottom: 8px;
+        gap: 2px;
+    }
+
+    .rose-card {
+        height: 52vh;
+    }
+
+    .detail-content > h1 {
+        font-size: 42px;
+    }
+
+    .detail-subtitle {
+        font-size: 16px;
+    }
+
+    .back-button {
+        margin-top: 3px;
+        padding: 7px 25px;
+        font-size: 14px;
+    }
+
+    .rose-text {
+        top: 29%;
+        height: 51%;
+    }
+
+    .rose-text h2 {
+        font-size: 15px;
+        margin-bottom: 6px;
+    }
+
+    .rose-text p,
+    .profile-section dl {
+        font-size: 11px;
+        line-height: 1.5;
+    }
+}
+/* スマホ版のAbout表示を維持 */
+@media screen and (max-width: 768px) {
+    .rose-layout {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    .rose-card {
+        position: static;
+        width: 100%;
+        height: auto;
+        max-width: none;
+        aspect-ratio: auto;
+        margin: 0;
+    }
+
+    .rose-frame {
+        display: none;
+    }
+
+    .rose-text {
+        position: static;
+        width: 100%;
+        height: auto;
+        padding: 0;
+        overflow: visible;
+        display: block;
+    }
+}
+/* =========================
+   スマホ版の元のレイアウトに戻す
+========================= */
+
+@media screen and (max-width: 768px) {
+    /* ケース用の囲みをレイアウト上なくす */
+    .rose-layout,
+    .rose-card,
+    .rose-text {
+        display: contents;
+    }
+
+    /* PC用ケース画像はスマホでは非表示 */
+    .rose-frame {
+        display: none;
+    }
+}
+
+/* PC版とスマホ版の表示切り替え */
+
+/* スマホ版 */
+@media screen and (max-width: 768px) {
+    .rose-layout-mobile {
+        display: contents;
+    }
+
+    .about-pc-layout {
+        display: none !important;
+    }
+}
+
+/* PC版 */
+@media screen and (min-width: 769px) {
+    .rose-layout-mobile {
+        display: none !important;
+    }
+
+    .about-pc-layout {
+        display: grid;
+    }
+}
+/* =====================================
+   PC版 About：4列レイアウト
+===================================== */
+
+@media screen and (min-width: 769px) {
+    .about-pc-layout {
+        width: 100%;
+        height: 100%;
+        min-height: 0;
+
+        display: grid;
+        grid-template-columns:
+            minmax(0, 1fr)
+            minmax(0, 1fr)
+            minmax(0, 1fr)
+            minmax(0, 1fr);
+
+        gap: 12px;
+        align-items: stretch;
+    }
+
+    /* 左右のバラのケース */
+    .about-pc-rose {
+        min-width: 0;
+        min-height: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .about-pc-rose img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    /* 中央のパネル */
+    .about-pc-panel {
+        min-width: 0;
+        min-height: 0;
+        padding: 18px 14px;
+
+        color: #fff0c2;
+        background: rgba(35, 5, 5, 0.92);
+        border: 1px solid #c99b42;
+        border-radius: 12px;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .about-pc-panel h2 {
+        margin: 0 0 18px;
+        color: #e9bd60;
+        font-size: clamp(16px, 1.3vw, 22px);
+        text-align: center;
+    }
+
+    .about-pc-panel p {
+        margin: 0 0 14px;
+        font-size: clamp(12px, 0.95vw, 15px);
+        line-height: 1.8;
+        overflow-wrap: anywhere;
+    }
+
+    /* 右中央の上下2段 */
+    .about-pc-activities {
+        min-width: 0;
+        min-height: 0;
+
+        display: grid;
+        grid-template-rows: 1fr 1fr;
+        gap: 12px;
+    }
+}
+/* PC版：About中央パネルの文字を調整 */
+@media screen and (min-width: 769px) {
+    .detail-main .about-pc-panel h2 {
+        font-size: clamp(16px, 1.2vw, 20px);
+        margin: 0 0 12px;
+    }
+
+    .detail-main .about-pc-panel p {
+        max-width: none;
+        font-size: clamp(12px, 0.85vw, 14px);
+        line-height: 1.6;
+        margin: 0 0 10px;
+        text-align: left;
+    }
+
+    .about-pc-activities {
+        grid-template-rows: 1.15fr 1fr;
+    }
+}
+/* PC版ヘッダー */
+@media screen and (min-width: 769px) {
+    .menu-button {
+        display: none !important;
+    }
+
+    .header-nav {
+        display: flex !important;
+        position: static;
+        width: auto;
+        padding: 0;
+        background: transparent;
+        border: none;
+        flex-direction: row;
+        align-items: center;
+        gap: 28px;
+    }
+
+    .header-nav a {
+        color: #e8c477;
+        font-size: 17px;
+        text-decoration: none;
+    }
+}
+/* PC版：中央パネルの文字調整 */
+@media screen and (min-width: 769px) {
+    .detail-main .about-pc-panel p:not(.detail-subtitle) {
+        max-width: none;
+        font-size: 12px !important;
+        line-height: 1.5 !important;
+        margin: 0 0 8px;
+        text-align: left;
+        overflow-wrap: anywhere;
+    }
+
+    .about-pc-panel {
+        padding: 12px 10px;
+        min-height: 0;
+        overflow: hidden;
+    }
+
+    .about-pc-activities {
+        grid-template-rows: 1.2fr 1fr;
+        min-height: 0;
+    }
+}
+/* PC版ヘッダー：トップページと同じホバー演出 */
+@media screen and (min-width: 769px) {
+    .header-nav a {
+        position: relative;
+        display: inline-block;
+        color: #e8c477;
+        text-decoration: none;
+        transition:
+            color 0.35s ease,
+            text-shadow 0.35s ease,
+            transform 0.35s ease;
+    }
+
+    .header-nav a::after {
+        content: "";
+        position: absolute;
+        left: 50%;
+        bottom: -8px;
+        width: 0;
+        height: 1px;
+        background: #e8c477;
+        box-shadow: 0 0 7px #e8c477;
+        transform: translateX(-50%);
+        transition: width 0.35s ease;
+    }
+
+    .header-nav a:hover {
+        color: #ffb6cf;
+        text-shadow: 0 0 9px #e8c477;
+        transform: translateY(-3px);
+    }
+
+    .header-nav a:hover::after {
+        width: 100%;
+    }
+}
+/* PC版：制作についての内容を少し下げる */
+@media screen and (min-width: 769px) {
+    .about-pc-activities > .about-pc-panel:first-child {
+        padding-top: 24px;
+    }
+}
+
+/* =====================================
+   PC版 About：バラの登場アニメーション
+===================================== */
+@media screen and (min-width: 769px) {
+    .about-pc-rose {
+        opacity: 0;
+        animation: aboutRoseIn 1.2s ease-out 0.2s forwards;
+    }
+
+    .about-pc-rose:last-child {
+        animation-delay: 0.5s;
+    }
+}
+
+@keyframes aboutRoseIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* =====================================
+   PC版 About：文字だけの登場アニメーション
+===================================== */
+@media screen and (min-width: 769px) {
+    .about-pc-panel h2,
+    .about-pc-panel p,
+    .profile-pc-panel dl {
+        opacity: 0;
+        animation: aboutTextIn 1s ease-out forwards;
+    }
+
+    /* プロフィール */
+    .profile-pc-panel h2 {
+        animation-delay: 0.8s;
+    }
+
+    .profile-pc-panel dl {
+        animation-delay: 1s;
+    }
+
+    /* 制作について */
+    .about-pc-activities > .about-pc-panel:first-child h2 {
+        animation-delay: 1.3s;
+    }
+
+    .about-pc-activities > .about-pc-panel:first-child p {
+        animation-delay: 1.5s;
+    }
+
+    .about-pc-activities > .about-pc-panel:last-child h2 {
+        animation-delay: 1.8s;
+    }
+
+    .about-pc-activities > .about-pc-panel:last-child p {
+        animation-delay: 2s;
+    }
+}
+
+@keyframes aboutTextIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

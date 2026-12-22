@@ -1,0 +1,3563 @@
+/* =========================
+   共通設定
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    background: #080403;
+    color: #e8c477;
+    font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+}
+
+/* =========================
+   ヘッダー
+========================= */
+
+.site-header {
+    width: 100%;
+    aspect-ratio: 2048 / 104;
+    background-image: url("../images/header_bg_compact.webp");
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    position: relative;
+    z-index: 100;
+}
+
+.header-inner {
+    width: 100%;
+    height: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 10px 3%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.header-logo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.header-logo img {
+    height: 75px;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+/* ナビゲーション */
+
+.header-nav {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    margin-right: 35px;
+}
+
+/* ハンバーガーボタン */
+.menu-button {
+    display: none;
+    width: 42px;
+    height: 42px;
+    margin-right: 15px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    padding: 0;
+}
+
+/* 三本線 */
+.menu-button span {
+    display: block;
+    width: 18px;
+    height: 1.5px;
+    background: #e8c477;
+    transition: all 0.3s ease;
+}
+
+/* マウスを乗せたときの動き */
+.menu-button:hover span {
+    background: #ffffff;
+    box-shadow: 0 0 8px #e8c477;
+}
+
+.menu-button:hover span:nth-child(1) {
+    transform: translateX(-4px);
+}
+
+.menu-button:hover span:nth-child(2) {
+    transform: translateX(4px);
+}
+
+.menu-button:hover span:nth-child(3) {
+    transform: translateX(-4px);
+}
+
+.header-nav a {
+    color: #e8c477;
+    text-decoration: none;
+    font-size: 18px;
+    white-space: nowrap;
+}
+
+.header-nav a:hover {
+    color: #ffffff;
+}
+
+.nav-line {
+    width: 1px;
+    height: 22px;
+    background: #c99b42;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    width: 100%;
+    min-height: 560px;
+    position: relative;
+    overflow: hidden;
+
+    background-image: url("../images/hero-background.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* 左側タイトル */
+
+.hero-title {
+    position: absolute;
+    z-index: 2;
+    left: 7%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 46%;
+    animation: hero-title-in 2s ease-out both;
+}
+
+.hero-title img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* 右側イラスト */
+
+.hero-illustration {
+    position: absolute;
+    z-index: 1;
+    right: 15px;
+    bottom: 8px;
+    width: 62%;
+    animation: hero-woman-in 2.5s ease-out 0.5s both;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+}
+
+.hero-illustration img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: right bottom;
+}
+
+/* 金色の枠 */
+
+.hero-frame {
+    position: absolute;
+    z-index: 3;
+    top: 10px;
+    right: 10px;
+    bottom: 10px;
+    left: 10px;
+    border: 1px solid #c99b42;
+    pointer-events: none;
+}
+
+.hero-frame::before {
+    content: "";
+    position: absolute;
+    inset: 5px;
+    border: 1px solid rgba(201, 155, 66, 0.35);
+}
+
+/* =========================
+   各セクション
+========================= */
+
+.content-section {
+    width: 100%;
+    min-height: 500px;
+    padding: 100px 5%;
+    background: #080403;
+    border-bottom: 1px solid rgba(201, 155, 66, 0.3);
+}
+
+.content-section h2 {
+    color: #e8c477;
+    font-size: 36px;
+    text-align: center;
+    font-weight: normal;
+}
+
+/* =========================
+   フッター
+========================= */
+
+.site-footer {
+    width: 100%;
+    padding: 30px 20px;
+    text-align: center;
+    color: #c99b42;
+    font-size: 14px;
+    background: #080403;
+}
+
+/* ゆっくり舞い落ちる花びら */
+body {
+    position: relative;
+}
+
+.petals {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 5;
+}
+
+.petals::before,
+.petals::after {
+    content: "";
+    position: absolute;
+    top: -40px;
+    width: 22px;
+    height: 30px;
+    background: url("../images/petal-red-trim.webp") center / contain no-repeat;
+}
+
+.petals::before {
+    left: 25%;
+    animation:
+        petal-fall-one 55s linear infinite,
+        petal-sway-one 4s ease-in-out infinite alternate;
+}
+
+.petals::after {
+    left: 75%;
+    width: 17px;
+    height: 24px;
+    animation:
+        petal-fall-two 65s linear infinite 8s,
+        petal-sway-two 5s ease-in-out infinite alternate;
+}
+
+@keyframes petal-fall-one {
+    to {
+        top: 100%;
+    }
+}
+
+@keyframes petal-fall-two {
+    to {
+        top: 100%;
+    }
+}
+
+@keyframes petal-sway-one {
+    from {
+        transform: translateX(-15px) rotate(-30deg);
+    }
+    to {
+        transform: translateX(35px) rotate(120deg);
+    }
+}
+
+@keyframes petal-sway-two {
+    from {
+        transform: translateX(20px) rotate(20deg);
+    }
+    to {
+        transform: translateX(-35px) rotate(-100deg);
+    }
+}
+
+.petals span {
+    position: absolute;
+    top: -30px;
+    width: 20px;
+    height: 27px;
+    background: url("../images/petal-red.webp") center / contain no-repeat;
+    animation:
+        petal-fall 70s linear infinite,
+        petal-sway 5s ease-in-out infinite alternate;
+}
+
+.petals span:nth-child(1) {
+    left: 10%;
+    animation-delay: 0s;
+}
+
+.petals span:nth-child(2) {
+    left: 22%;
+    animation-delay: -8.75s;
+}
+
+.petals span:nth-child(3) {
+    left: 35%;
+    animation-delay: -17.5s;
+}
+
+.petals span:nth-child(4) {
+    left: 48%;
+    animation-delay: -26.25s;
+}
+
+.petals span:nth-child(5) {
+    left: 61%;
+    animation-delay: -35s;
+}
+
+.petals span:nth-child(6) {
+    left: 74%;
+    animation-delay: -43.75s;
+}
+
+.petals span:nth-child(7) {
+    left: 87%;
+    animation-delay: -52.5s;
+}
+
+.petals span:nth-child(8) {
+    left: 96%;
+    animation-delay: -61.25s;
+}
+@keyframes petal-fall {
+    to {
+        top: 100%;
+    }
+}
+
+@keyframes petal-sway {
+    from {
+        transform: translateX(-100px) rotate(-40deg);
+    }
+    to {
+        transform: translateX(100px) rotate(140deg);
+    }
+}
+
+/* =========================
+   タブレット
+========================= */
+
+@media screen and (max-width: 900px) {
+    .header-inner {
+        flex-direction: column;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .header-logo img {
+        width: 190px;
+    }
+
+    .header-nav {
+        gap: 14px;
+    }
+
+    .header-nav a {
+        font-size: 15px;
+    }
+
+    .hero {
+        min-height: 430px;
+    }
+}
+
+/* =========================
+   スマートフォン
+========================= */
+
+@media screen and (max-width: 600px) {
+    .portfolio-logo {
+        width: 145px;
+        height: auto;
+        max-width: 45vw;
+        object-fit: contain;
+    }
+
+    .site-header {
+        width: 100%;
+        aspect-ratio: 2172 / 360;
+        min-height: 0;
+        background-image: url("../images/header_bg_mobile_slim.webp");
+        background-size: 100% 100%;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    .header-inner {
+        flex-direction: row;
+        position: relative;
+        padding: 10px 15px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .header-logo img {
+        width: auto;
+        height: 65px;
+        max-width: 55vw;
+        object-fit: contain;
+        display: block;
+    }
+
+    /* 三本線を表示 */
+
+    .menu-button {
+        display: flex;
+        flex-shrink: 0;
+        margin-right: 5px;
+        border: none;
+        background: transparent;
+        position: absolute;
+        right: 15px;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+
+    /* メニューは最初は非表示 */
+    .header-nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        right: 10px;
+        width: 180px;
+        padding: 10px;
+        background: #160807;
+        border: 1px solid #c99b42;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        z-index: 200;
+    }
+
+    /* クリックすると表示 */
+    .header-nav.open {
+        display: flex;
+    }
+
+    .header-nav a {
+        padding: 12px;
+        font-size: 16px;
+    }
+
+    .nav-line {
+        width: 100%;
+        height: 1px;
+    }
+
+    .hero {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        aspect-ratio: 900 / 500;
+
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    .hero-title {
+        top: 50%;
+        left: 5%;
+        transform: none;
+        width: 55%;
+    }
+
+    .hero-illustration {
+        width: 85%;
+        height: 75%;
+    }
+
+    .content-section {
+        min-height: 400px;
+        padding: 70px 5%;
+    }
+
+    .content-section h2 {
+        font-size: 28px;
+    }
+}
+/* PC用 */
+@media screen and (min-width: 901px) {
+    .petals span {
+        width: 50px !important;
+        height: 32px !important;
+    }
+}
+
+/* スマホ用 */
+@media screen and (max-width: 600px) {
+    .header-inner {
+        padding: 0 3%;
+        height: 100%;
+        align-items: center;
+    }
+
+    .petals span {
+        width: 16px !important;
+        height: 22px !important;
+    }
+    /* スマホ用：ヘッダーロゴ */
+    .site-header .header-logo img {
+        width: auto !important;
+        height: 34px !important;
+        max-height: 34px !important;
+        object-fit: contain;
+    }
+}
+/* スマホ用：ヘッダーとヒーローの隙間 */
+@media screen and (max-width: 600px) {
+    .hero {
+        margin-top: 0;
+    }
+} /* ヒーローロゴの登場 */
+@keyframes hero-title-in {
+    from {
+        opacity: 0;
+        transform: translateY(-50%) translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(-50%) translateY(0);
+    }
+}
+/* 女性イラストの登場 */
+@keyframes hero-woman-in {
+    from {
+        opacity: 0;
+        transform: translateX(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+/* =========================
+   About PC版
+========================= */
+
+.about-section {
+    width: 100%;
+    aspect-ratio: 2048 / 684;
+
+    background-image: url("../images/about_background (2).webp");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100% 100%;
+
+    position: relative;
+    box-sizing: border-box;
+}
+
+.about-inner {
+    width: 100%;
+    height: 100%;
+    padding: 3% 2%;
+    box-sizing: border-box;
+
+    display: grid;
+    grid-template-columns: 52% 48%;
+    align-items: center;
+}
+
+/* 左側の文字画像 */
+.about-text {
+    width: 90%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    transform: translate(88px, -10px);
+}
+
+/* 右側の写真画像 */
+/* PC版：右側の画像位置調整 */
+/* PC版：右側の簪の位置調整 */
+/* PC版：右側の簪の位置調整 */
+@media screen and (min-width: 901px) {
+    .about-right-panel {
+        position: absolute;
+        top: 5%;
+        right: 8%;
+        width: 25%;
+        height: auto;
+        object-fit: contain;
+        display: block;
+        transform: none;
+        z-index: 2;
+    }
+}
+@media screen and (max-width: 600px) {
+    .header-logo {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+    }
+}
+
+/* PC用ヘッダー背景を復元 */
+@media screen and (min-width: 901px) {
+    .site-header {
+        background-image: url("../images/header_bg_compact.webp");
+        background-size: 100% 100%;
+        background-position: center;
+        background-repeat: no-repeat;
+        aspect-ratio: 2048 / 104;
+    }
+}
+
+/* スマホ用ヘッダーの位置調整 */
+@media screen and (max-width: 600px) {
+    .site-header {
+        width: 100%;
+        margin: 0;
+        aspect-ratio: 2172 / 200;
+        min-height: 0;
+        background-image: url("../images/header_bg_mobile_slim.webp");
+        background-size: 100% 100%;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    .header-inner {
+        width: 100%;
+        height: 100%;
+        min-height: 0;
+        padding: 0;
+    }
+
+    .header-logo {
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .menu-button {
+        right: 12%;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+}
+
+/* PC用 Hero 調整 */
+@media screen and (min-width: 901px) {
+    .hero {
+        width: 100%;
+        height: calc(100vh - 100px);
+        min-height: 0;
+        position: relative;
+        overflow: hidden;
+
+        /* 背景画像の上下を切らずに表示 */
+        background-size: 100% 100%;
+        background-position: center;
+        background-repeat: no-repeat;
+
+        margin: 0;
+    }
+
+    /* 女性イラスト */
+    .hero-illustration {
+        width: 49%;
+        height: calc(100% - 36px);
+        right: 22px;
+        bottom: 18px;
+    }
+
+    .hero-illustration img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        object-position: right bottom;
+    }
+
+    /* 金枠 */
+    .hero-frame {
+        top: 10px;
+        right: 10px;
+        bottom: 10px;
+        left: 10px;
+    }
+
+    /* Aboutとの間隔 */
+    .about-section {
+        margin-top: 0;
+        position: relative;
+    }
+}
+/* PC用：ヘッダーとHeroの間隔 */
+@media screen and (min-width: 901px) {
+    .hero {
+        margin-top: 6px;
+    }
+}
+
+/* PC用：月をさらに大きく右上へ */
+.hero-moon {
+    position: absolute;
+    z-index: 1;
+    width: 50%;
+    top: 45%;
+    right: 45%;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+
+.hero-moon img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+/* スマホ用：月を大きく右上に配置 */
+@media screen and (max-width: 600px) {
+    .hero-moon {
+        width: 80%;
+        top: 2.5%;
+        right: -10%;
+        transform: none;
+    }
+}
+
+/* PC用：左側タイトルを少し小さく */
+@media screen and (min-width: 901px) {
+    .hero-title {
+        width: 45%;
+        left: 9%;
+        top: 55%;
+    }
+}
+/* ハンバーガー：一番下の線を濃く */
+.menu-button span:nth-child(3) {
+    background: #e8c477;
+    height: 1.5px;
+}
+
+/* 桜の簪風ハンバーガーメニュー */
+.menu-button span {
+    position: relative;
+    background: #e8c477;
+    transition: all 0.4s ease;
+}
+
+/* 線の右端に桜の花 */
+.menu-button span::after {
+    content: "✿";
+    position: absolute;
+    right: -14px;
+    top: -9px;
+    color: #e9a0b5;
+    font-size: 13px;
+    line-height: 1;
+    transition: all 0.4s ease;
+}
+
+/* ホバー時：金色を輝かせる */
+.menu-button:hover span {
+    background: #ffd978;
+    box-shadow: 0 0 7px #e8c477;
+}
+
+/* ホバー時：桜を濃いピンクに */
+.menu-button:hover span::after {
+    color: #ff8fb5;
+    text-shadow: 0 0 7px #ff8fb5;
+    transform: rotate(20deg) scale(1.2);
+}
+.menu-button[aria-expanded="true"] span:nth-child(1) {
+    transform: translateY(7.5px) rotate(45deg);
+}
+
+.menu-button[aria-expanded="true"] span:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-button[aria-expanded="true"] span:nth-child(3) {
+    transform: translateY(-7.5px) rotate(-45deg);
+}
+
+/* 桜の簪：ゆっくり回転して輝く */
+.menu-button span::after {
+    transition:
+        transform 0.6s ease,
+        color 0.6s ease,
+        text-shadow 0.6s ease;
+}
+
+/* ホバー時 */
+.menu-button:hover span::after {
+    color: #ff8fb5;
+    text-shadow:
+        0 0 5px #ff8fb5,
+        0 0 10px #e8c477;
+    transform: rotate(45deg) scale(1.3);
+}
+
+/* メニューを開いたとき */
+.menu-button[aria-expanded="true"] span::after {
+    color: #ff8fb5;
+    text-shadow: 0 0 8px #ff8fb5;
+    transform: rotate(90deg) scale(1.2);
+}
+/* 桜の簪メニュー：開いたときのナビゲーション */
+.header-nav {
+    border: 1px solid #c99b42;
+    border-radius: 4px;
+    box-shadow: 0 4px 15px rgba(201, 155, 66, 0.25);
+}
+
+/* ナビゲーションの文字 */
+.header-nav a {
+    color: #e8c477;
+    text-decoration: none;
+    padding: 12px 10px;
+    transition:
+        color 0.3s ease,
+        text-shadow 0.3s ease;
+}
+
+/* マウスを乗せたとき */
+.header-nav a:hover {
+    color: #ffb6c9;
+    text-shadow: 0 0 8px rgba(255, 182, 201, 0.8);
+}
+
+/* 金色の区切り線 */
+.header-nav .nav-line {
+    width: 100%;
+    height: 1px;
+    background: rgba(201, 155, 66, 0.5);
+}
+/* メニューが開くときのふんわり表示 */
+.header-nav {
+    transform: translateY(-8px);
+    opacity: 0;
+    transition:
+        opacity 0.4s ease,
+        transform 0.4s ease;
+    pointer-events: none;
+}
+
+.header-nav.open {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* ナビゲーション項目を順番に表示 */
+.header-nav.open a {
+    animation: sakuraMenuIn 0.5s ease both;
+}
+
+.header-nav.open a:nth-of-type(2) {
+    animation-delay: 0.08s;
+}
+
+.header-nav.open a:nth-of-type(3) {
+    animation-delay: 0.16s;
+}
+
+.header-nav.open a:nth-of-type(4) {
+    animation-delay: 0.24s;
+}
+
+.header-nav.open a:nth-of-type(5) {
+    animation-delay: 0.32s;
+}
+
+@keyframes sakuraMenuIn {
+    from {
+        opacity: 0;
+        transform: translateY(-6px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* PC用ナビゲーションのデザイン復旧 */
+@media screen and (min-width: 901px) {
+    .header-nav {
+        display: flex;
+        align-items: center;
+        gap: 22px;
+        margin-right: 35px;
+
+        border: none;
+        border-radius: 0;
+        box-shadow: none;
+
+        padding: 0;
+        opacity: 1;
+        transform: none;
+        pointer-events: auto;
+    }
+
+    .header-nav a {
+        padding: 0;
+    }
+
+    .header-nav .nav-line {
+        width: 1px;
+        height: 22px;
+        background: #c99b42;
+    }
+}
+
+/* =========================
+   About スマホ版：縦並び
+========================= */
+@media screen and (max-width: 900px) {
+    .about-section {
+        aspect-ratio: auto;
+        height: 420px;
+        background-size: 100% auto;
+        background-image: url("../images/about_background.webp");
+        background-position: top center;
+        background-repeat: no-repeat;
+    }
+
+    .about-inner {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+        padding: 35px 5% 160px;
+    }
+
+    .about-text {
+        width: 78%;
+        height: auto;
+        object-fit: contain;
+        display: block;
+        margin-top: 10px;
+        margin-left: 70px;
+        align-self: center;
+        transform: translateX(-8%);
+    }
+
+    .about-right-panel {
+        position: absolute;
+        top: 60px;
+        right: 7%;
+        width: 25%;
+        height: auto;
+        object-fit: contain;
+        z-index: 2;
+    }
+}
+/* =========================
+   About 和風「もっと見る」ボタン
+========================= */
+
+/* PC用：もっと見るボタン */
+@media screen and (min-width: 901px) {
+    .about-more {
+        position: absolute;
+        top: 20%;
+        left: 33%;
+        transform: translate(-50%, -50%);
+
+        display: block;
+        width: 180px;
+        margin: 0;
+        padding: 12px 20px;
+        text-align: center;
+        color: #e8c875;
+        background: linear-gradient(135deg, #260605, #5a100d, #260605);
+        border: 2px solid #c99b42;
+        outline: 1px solid #c99b42;
+        outline-offset: 4px;
+        font-family: "Yu Mincho", serif;
+        font-size: 16px;
+        letter-spacing: 3px;
+        text-decoration: none;
+        transition: all 0.35s ease;
+    }
+}
+
+/* スマホ用：もっと見るボタン */
+/* スマホ用：和風ボタン */
+@media screen and (max-width: 600px) {
+    .about-more {
+        display: block;
+        width: 85px;
+        margin: -8px auto 10px;
+        padding: 1px 2px;
+        font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+        font-size: 9px;
+        font-weight: normal;
+        letter-spacing: 1px;
+        color: #e8c477;
+        background: linear-gradient(135deg, #260605, #5a100d, #260605);
+        border: 1px solid #c99b42;
+        text-align: center;
+        text-decoration: none;
+    }
+}
+
+/* ホバー時：赤と金をはっきり変化 */
+.about-more:hover {
+    color: #fff8dc;
+    background: linear-gradient(135deg, #a52a20, #7b100c, #a52a20);
+    border-color: #ffe08a;
+    outline-color: #ffe08a;
+    box-shadow: 0 0 14px rgba(255, 210, 100, 0.7);
+    transition: all 0.3s ease;
+}
+/* 桜の花びらをホバー時に表示 */
+.about-more {
+    position: relative;
+    overflow: hidden;
+}
+
+.about-more::after {
+    content: "✿";
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%) scale(0.7);
+    color: #ffb6c9;
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+.about-more:hover::after {
+    opacity: 1;
+    transform: translateY(-50%) scale(1.2) rotate(20deg);
+}
+
+/* スマホのタップ時 */
+.about-more:active {
+    transform: translateY(-1px);
+}
+
+/* =========================
+   タブレット・中間サイズのヘッダー調整
+   601px〜900px
+========================= */
+
+@media screen and (min-width: 601px) and (max-width: 900px) {
+    /* ヘッダーの高さ */
+    .site-header {
+        aspect-ratio: auto;
+        height: 100px;
+        min-height: 100px;
+    }
+
+    /* ロゴとメニューを横並び */
+    .header-inner {
+        width: 100%;
+        height: 100%;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        padding: 0 5%;
+        gap: 0;
+    }
+
+    /* ロゴ */
+    .header-logo img {
+        width: auto;
+        height: 55px;
+        max-width: 55vw;
+        object-fit: contain;
+    }
+
+    /* ハンバーガーメニューを表示 */
+    .menu-button {
+        display: flex;
+        position: absolute;
+        right: 6%;
+        top: 50%;
+        transform: translateY(-50%);
+        margin: 0;
+    }
+
+    /* ナビは最初は隠す */
+    .header-nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        right: 6%;
+        width: 180px;
+        margin: 0;
+        padding: 10px;
+        background: #160807;
+        border: 1px solid #c99b42;
+        border-radius: 4px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        z-index: 200;
+    }
+
+    /* クリックで表示 */
+    .header-nav.open {
+        display: flex;
+    }
+
+    /* 区切り線 */
+    .header-nav .nav-line {
+        width: 100%;
+        height: 1px;
+    }
+
+    /* ナビの文字 */
+    .header-nav a {
+        padding: 12px;
+        font-size: 16px;
+    }
+}
+
+/* =========================
+   About 中間サイズ調整
+   601px〜900px
+========================= */
+
+@media screen and (min-width: 601px) and (max-width: 900px) {
+    /* Aboutセクション */
+    .about-section {
+        width: 100%;
+        height: auto;
+        min-height: 500px;
+        aspect-ratio: auto;
+        background-size: 100% auto;
+        background-position: top center;
+        background-repeat: no-repeat;
+    }
+
+    .about-inner {
+        width: 100%;
+        height: auto;
+        min-height: 500px;
+        padding: 35px 5% 45px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: relative;
+    }
+
+    /* 左側の文字画像 */
+    .about-text {
+        width: 72%;
+        height: auto;
+        margin: 10px auto 20px;
+        transform: none;
+    }
+
+    /* 右側の装飾画像 */
+    .about-right-panel {
+        position: absolute;
+        top: 35px;
+        right: 5%;
+        width: 23%;
+        height: auto;
+        object-fit: contain;
+        z-index: 2;
+    }
+
+    /* もっと見るボタン */
+    .about-more {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+
+        display: block;
+        width: 160px;
+        margin: -5px auto 10px;
+        padding: 10px 15px;
+
+        color: #e8c875;
+        background: linear-gradient(135deg, #260605, #5a100d, #260605);
+        border: 2px solid #c99b42;
+        outline: 1px solid #c99b42;
+        outline-offset: 3px;
+
+        font-family: "Yu Mincho", serif;
+        font-size: 15px;
+        letter-spacing: 2px;
+        text-align: center;
+        text-decoration: none;
+        transition: all 0.35s ease;
+    }
+}
+
+.about-section {
+    min-height: 500px;
+}
+
+.about-inner {
+    min-height: 500px;
+}
+
+/* About「もっと見る」ボタン全体を反応範囲にする */
+.about-more {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    pointer-events: auto;
+    position: relative;
+    z-index: 10;
+}
+/* =========================
+   PC版 About サイズ調整
+   901px以上
+========================= */
+@media screen and (min-width: 901px) {
+    .about-section {
+        aspect-ratio: auto;
+        height: clamp(160px, 10vw, 200px);
+    }
+
+    .about-inner {
+        height: 100%;
+    }
+
+    .about-text {
+        width: 78%;
+        height: auto;
+        margin-top: -80px;
+        transform: none;
+    }
+
+    .about-right-panel {
+        width: 11%;
+        top: 8%;
+        right: 15%;
+    }
+
+    .about-left-content {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        grid-column: 1;
+        transform: translateX(100px);
+    }
+
+    .about-more {
+        position: relative;
+        width: 90px;
+        padding: 4px 5px;
+        font-size: 10px;
+        line-height: 1.4;
+        letter-spacing: 1px;
+        margin: 10px 0 0 128px;
+        transform: none;
+        left: auto;
+        top: auto;
+        z-index: 10;
+    }
+}
+
+/* PC版：くし形簪 */
+@media screen and (min-width: 901px) {
+    .about-kushi-kanzashi {
+        position: absolute;
+        width: 18%;
+        top: 34%;
+        right: 15%;
+        height: auto;
+        object-fit: contain;
+        z-index: 3;
+    }
+}
+
+/* タブレット・スマホでは非表示 */
+@media screen and (max-width: 900px) {
+    .about-kushi-kanzashi {
+        display: none;
+    }
+}
+
+/* PC版：くし形簪のゆったりした動き */
+@media screen and (min-width: 901px) {
+    .about-kushi-kanzashi {
+        animation: kanzashi-float 5s ease-in-out infinite;
+        transform-origin: center center;
+    }
+}
+
+@keyframes kanzashi-float {
+    0% {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    25% {
+        transform: translateY(-6px) rotate(2deg);
+    }
+
+    50% {
+        transform: translateY(-10px) rotate(0deg);
+    }
+
+    75% {
+        transform: translateY(-5px) rotate(-2deg);
+    }
+
+    100% {
+        transform: translateY(0) rotate(0deg);
+    }
+}
+
+@media screen and (min-width: 901px) {
+    .about-right-panel {
+        animation: hana-kanzashi-sway 3.5s ease-in-out infinite;
+        transform-origin: 50% 15%;
+    }
+}
+
+@keyframes hana-kanzashi-sway {
+    0%,
+    100% {
+        transform: rotate(0deg);
+    }
+    50% {
+        transform: rotate(2deg);
+    }
+}
+
+/* スマホ版 About：簪のゆったりした揺れ */
+@media screen and (max-width: 600px) {
+    .about-right-panel {
+        animation: hana-kanzashi-sway 3.5s ease-in-out infinite;
+        transform-origin: 50% 15%;
+    }
+}
+
+/* =========================
+   Works スマホ版
+========================= */
+@media screen and (max-width: 600px) {
+    .works-section {
+        width: 100%;
+        background-image: url("../images/works-mobile-bg.webp");
+        background-size: 100% auto;
+        background-color: #240605;
+        background-position: center top;
+        background-repeat: no-repeat;
+        padding: 110px 5% 50px;
+    }
+
+    .works-inner {
+        width: 100%;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+
+    .works-title {
+        display: none;
+        width: 65%;
+        height: auto;
+        margin: 0 auto 30px;
+    }
+
+    .works-grid {
+        display: grid;
+        width: 86%;
+        margin: 0 auto;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px 16px;
+    }
+    .works-item {
+        display: block;
+        width: 100%;
+        text-align: center;
+        text-decoration: none;
+    }
+
+    .works-item img {
+        display: block;
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
+    .works-caption {
+        margin-top: 9px;
+        color: #e8c477;
+        font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+        font-size: 15px;
+        letter-spacing: 2px;
+        text-align: center;
+        text-shadow: 0 0 6px rgba(201, 155, 66, 0.5);
+    }
+
+    .works-see-all {
+        display: block;
+        width: 110px;
+        margin: 5px auto 0;
+        padding: 5px;
+        position: relative;
+        overflow: hidden;
+        transition: all 0.35s ease;
+        color: #fff0c2;
+        font-weight: bold;
+        text-shadow: 0 0 5px rgba(255, 220, 150, 0.7);
+        background: linear-gradient(135deg, #260605, #5a100d, #260605);
+        border: 1px solid #c99b42;
+        text-align: center;
+        text-decoration: none;
+        letter-spacing: 2px;
+        font-size: 11px;
+    }
+}
+/* スマホ版 About の余分な高さを調整 */
+@media screen and (max-width: 600px) {
+    .about-section {
+        min-height: 0;
+    }
+
+    .about-inner {
+        min-height: 0;
+    }
+}
+/* スマホ版：AboutとWorksの間隔を縮める */
+@media screen and (max-width: 600px) {
+    .works-section {
+        margin-top: 0px;
+    }
+}
+
+/* ← この下に貼り付ける！ */
+
+/* Worksボタン：Aboutと同じ動き */
+.works-see-all:hover {
+    color: #fff8dc;
+    background: linear-gradient(135deg, #a52a20, #7b100c, #a52a20);
+    border-color: #ffe08a;
+    outline-color: #ffe08a;
+    box-shadow: 0 0 14px rgba(255, 210, 100, 0.7);
+}
+/* スマホでタップしたとき桜を表示 */
+.works-see-all:active::after {
+    opacity: 1;
+    transform: translateY(-50%) scale(1.2) rotate(20deg);
+}
+
+/* Worksボタンに桜を表示 */
+.works-see-all::after {
+    content: "🌸";
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%) scale(0.7);
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+/* マウスを乗せると桜が現れる */
+.works-see-all:hover::after {
+    opacity: 1;
+    transform: translateY(-50%) scale(1.2) rotate(20deg);
+}
+
+/* スマホでタップしたとき */
+.works-see-all:active::after {
+    opacity: 1;
+    transform: translateY(-50%) scale(1.2);
+}
+
+/* Works作品：ホバーアニメーション */
+.works-item img {
+    transition:
+        transform 0.35s ease,
+        filter 0.35s ease;
+}
+
+/* 画像にマウスを乗せたとき */
+.works-item:hover img {
+    transform: scale(1.04);
+    filter: brightness(1.15) drop-shadow(0 0 8px rgba(232, 196, 119, 0.8));
+}
+
+/* 作品名の変化 */
+.works-caption {
+    transition: all 0.35s ease;
+}
+
+.works-item:hover .works-caption {
+    color: #fff0c2;
+    text-shadow:
+        0 0 6px #e8c477,
+        0 0 12px #c99b42;
+}
+
+/* スマホでタップしたとき */
+.works-item:active img {
+    transform: scale(1.02);
+}
+/* PC版：Heroの月と女性を少し小さく */
+@media screen and (min-width: 901px) {
+    .hero-moon {
+        width: 50%;
+        right: 5%;
+    }
+
+    .hero-illustration {
+        width: 35%;
+    }
+    .hero-title {
+        width: 35%;
+        left: 15%;
+    }
+}
+
+/* =========================
+ 
+/* =========================
+   Works PC版：4作品を横一列
+========================= */
+@media screen and (min-width: 901px) {
+    .works-section {
+        width: 100%;
+        padding: 55px 4% 45px;
+    }
+
+    .works-inner {
+        width: 100%;
+        max-width: 1400px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .works-title {
+        display: block;
+        width: 260px;
+        height: auto;
+        margin: 0 auto 35px;
+    }
+
+    .works-grid {
+        display: grid;
+        width: 100%;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 25px;
+        align-items: start;
+    }
+
+    .works-item {
+        display: block;
+        width: 100%;
+        text-align: center;
+        text-decoration: none;
+        color: #e8c477;
+    }
+
+    .works-item img {
+        display: block;
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
+    .works-caption {
+        margin-top: 14px;
+        color: #e8c477;
+        font-size: 18px;
+        letter-spacing: 2px;
+        text-align: center;
+    }
+
+    .works-see-all {
+        display: block;
+        width: 150px;
+        margin: 40px auto 0;
+        padding: 10px;
+        text-align: center;
+        color: #fff0c2;
+        font-weight: bold;
+        text-decoration: none;
+        text-shadow:
+            0 0 5px rgba(255, 220, 150, 0.8),
+            0 0 10px rgba(232, 196, 119, 0.5);
+    }
+}
+
+/* =========================
+   Works 中間サイズ：2列
+   601px〜900px
+========================= */
+@media screen and (min-width: 601px) and (max-width: 900px) {
+    .works-section {
+        width: 100%;
+        padding: 60px 4% 45px;
+        background-color: #240605;
+    }
+
+    .works-inner {
+        width: 100%;
+        max-width: 750px;
+        margin: 0 auto;
+    }
+
+    .works-title {
+        display: block;
+        width: 65%;
+        max-width: 360px;
+        height: auto;
+        margin: 0 auto 30px;
+    }
+
+    .works-grid {
+        display: grid;
+        width: 100%;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+    }
+
+    .works-item img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    .works-caption {
+        margin-top: 10px;
+        text-align: center;
+        font-size: 16px;
+    }
+
+    .works-see-all {
+        display: block;
+        margin: 35px auto 0;
+        text-align: center;
+    }
+}
+
+/* Heroロゴ：タブレット・中間サイズ調整 */
+@media screen and (min-width: 601px) and (max-width: 900px) {
+    .hero-title {
+        width: 25%;
+        max-width: 320px;
+        left: 7%;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+
+    .hero-title img {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+}
+/* 中間サイズ：AboutとWorksの間隔調整 */
+@media screen and (min-width: 601px) and (max-width: 900px) {
+    .works-section {
+        margin-top: 70px;
+    }
+}
+/* スマホ版：AboutとWorksの余白を整理 */
+@media screen and (max-width: 600px) {
+    .about-section {
+        height: auto;
+        min-height: 0;
+    }
+
+    .about-inner {
+        min-height: 0;
+        padding-bottom: 20px;
+    }
+
+    .works-section {
+        margin-top: -20px;
+    }
+}
+
+/* =================================
+   Worksロゴ左右のバラ装飾
+   PC・スマホ対応
+================================= */
+
+.works-section {
+    position: relative;
+}
+
+/* バラ共通 */
+.works-section::before,
+.works-section::after {
+    content: "";
+    position: absolute;
+    background-image: url("../images/rose-clean-transparent.webp");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    pointer-events: none;
+    z-index: 5;
+
+    animation:
+        works-rose-float 6s ease-in-out infinite,
+        works-rose-rotate 36s linear infinite;
+}
+
+/* 左のバラ */
+.works-section::before {
+    left: calc(50% - 205px);
+}
+
+/* 右のバラ */
+.works-section::after {
+    left: calc(50% + 115px);
+}
+
+/* PC */
+@media screen and (min-width: 901px) {
+    .works-section::before,
+    .works-section::after {
+        top: 35px;
+        width: 90px;
+        height: 90px;
+    }
+}
+
+/* 中間サイズは非表示 */
+@media screen and (min-width: 601px) and (max-width: 900px) {
+    .works-section::before,
+    .works-section::after {
+        display: none;
+    }
+}
+
+/* スマホ */
+@media screen and (max-width: 600px) {
+    .works-section::before,
+    .works-section::after {
+        top: 35px;
+        width: 38px;
+        height: 38px;
+    }
+
+    .works-section::before {
+        left: calc(50% - 125px);
+    }
+
+    .works-section::after {
+        left: calc(50% + 87px);
+    }
+}
+
+/* ふわふわ上下に動く */
+@keyframes works-rose-float {
+    0%,
+    100% {
+        translate: 0 0;
+    }
+    50% {
+        translate: 0 -7px;
+    }
+}
+
+/* ゆっくり回転 */
+@keyframes works-rose-rotate {
+    from {
+        rotate: 0deg;
+    }
+    to {
+        rotate: 360deg;
+    }
+}
+/* PC版 See all ボタン */
+@media screen and (min-width: 901px) {
+    .works-see-all {
+        display: block;
+        width: 170px;
+        margin: 35px auto 0;
+        padding: 12px 20px;
+
+        color: #fff0c2;
+        background: linear-gradient(135deg, #260605, #7b100c, #260605);
+        border: 2px solid #c99b42;
+        outline: 1px solid #c99b42;
+        outline-offset: 3px;
+
+        text-align: center;
+        text-decoration: none;
+        font-size: 15px;
+        letter-spacing: 3px;
+        transition: all 0.35s ease;
+    }
+
+    .works-see-all:hover {
+        color: #fff8dc;
+        background: linear-gradient(135deg, #a52a20, #7b100c, #a52a20);
+        border-color: #ffe08a;
+        box-shadow: 0 0 14px rgba(255, 210, 100, 0.7);
+    }
+}
+
+/* =========================
+   SKILL スマホ版
+========================= */
+@media screen and (max-width: 600px) {
+    .skill-section {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        padding: 15px 5%;
+        margin: 0;
+        box-sizing: border-box;
+
+        background-color: #080403;
+        background-image: url("../images/skill-bg-sp.webp");
+        background-size: 94% 100%;
+        background-position: center;
+        background-repeat: no-repeat;
+
+        display: flex;
+        justify-content: center;
+    }
+
+    .skill-inner {
+        width: 100%;
+        max-width: 500px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* ロゴ */
+    .skill-heading {
+        text-align: center;
+        color: #fff0c2;
+        margin: 12px 0 18px;
+    }
+
+    .skill-heading h2 {
+        font-size: 36px;
+        line-height: 1.1;
+        font-weight: bold;
+        text-shadow: 0 2px 5px rgba(0, 0, 0, 0.8);
+    }
+
+    .skill-heading p {
+        font-size: 16px;
+        letter-spacing: 5px;
+        margin-top: 8px;
+    }
+    /* 4つのカード */
+    .skill-grid {
+        width: 52%;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 30px;
+        row-gap: 40px;
+        justify-items: center;
+    }
+
+    .skill-grid img {
+        display: block;
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+    .skill-grid img {
+        display: block;
+        width: 100%;
+        max-width: 180px;
+        height: auto;
+        object-fit: contain;
+    }
+    /* 花びらをページ全体に表示 */
+    .petals {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        overflow: hidden;
+        pointer-events: none;
+        z-index: 50;
+    }
+}
+/* =========================
+   SKILL PC版
+========================= */
+@media screen and (min-width: 901px) {
+    .skill-section {
+        width: 100%;
+        min-height: 520px;
+        padding: 50px 5%;
+        box-sizing: border-box;
+
+        background-image: url("../images/about_background (2).webp");
+        background-size: 100% 100%;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    .skill-inner {
+        width: 100%;
+        max-width: 1400px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .skill-heading {
+        text-align: center;
+        margin: 0 0 45px;
+    }
+
+    .skill-grid {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 30px;
+        justify-items: center;
+    }
+
+    .skill-grid img {
+        display: block;
+        width: 100%;
+        max-width: 160px;
+        height: auto;
+        object-fit: contain;
+    }
+}
+
+/* =========================
+   SKILL 登場アニメーション
+   PC版
+========================= */
+
+/* 最初は非表示 */
+.skill-heading,
+.skill-grid img {
+    opacity: 0;
+    transform: translateY(40px);
+    transition:
+        opacity 1.3s ease-out,
+        transform 1.3s ease-out;
+}
+/* ロゴが先に登場 */
+.skill-section.is-visible .skill-heading {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: 0s;
+}
+
+/* 画像が左から順番に登場 */
+.skill-section.is-visible .skill-grid img {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.skill-section.is-visible .skill-grid img:nth-child(1) {
+    transition-delay: 0.3s;
+}
+
+.skill-section.is-visible .skill-grid img:nth-child(2) {
+    transition-delay: 0.6s;
+}
+
+.skill-section.is-visible .skill-grid img:nth-child(3) {
+    transition-delay: 0.9s;
+}
+
+.skill-section.is-visible .skill-grid img:nth-child(4) {
+    transition-delay: 1.2s;
+}
+
+/* スマホ版 SKILLカードの登場アニメーション */
+@media screen and (max-width: 600px) {
+    .skill-grid img {
+        opacity: 0;
+        transform: translateY(15px);
+        transition:
+            opacity 0.8s ease,
+            transform 0.8s ease;
+    }
+
+    .skill-section.is-visible .skill-grid img {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    .skill-section.is-visible .skill-grid img:nth-child(1) {
+        transition-delay: 0.1s;
+    }
+
+    .skill-section.is-visible .skill-grid img:nth-child(2) {
+        transition-delay: 0.3s;
+    }
+
+    .skill-section.is-visible .skill-grid img:nth-child(3) {
+        transition-delay: 0.5s;
+    }
+
+    .skill-section.is-visible .skill-grid img:nth-child(4) {
+        transition-delay: 0.7s;
+    }
+}
+/* SKILLカード：PC版ホバーアニメーション */
+@media screen and (min-width: 901px) {
+    .skill-grid img {
+        transition:
+            transform 0.35s ease,
+            filter 0.35s ease;
+    }
+
+    .skill-grid img:hover {
+        transform: translateY(-10px) scale(1.06);
+        filter: drop-shadow(0 8px 12px rgba(232, 196, 119, 0.45));
+    }
+}
+/* SKILL：右下のバラ装飾 */
+@media screen and (min-width: 901px) {
+    .skill-section {
+        position: relative;
+        overflow: hidden;
+    }
+
+    .skill-rose {
+        position: absolute;
+        top: 10px;
+        width: 180px;
+        height: auto;
+        opacity: 0.9;
+        pointer-events: none;
+        z-index: 1;
+    }
+
+    .skill-rose-left {
+        left: 0;
+    }
+
+    .skill-rose-right {
+        right: 0;
+        transform: scaleX(-1);
+    }
+
+    .skill-inner {
+        position: relative;
+        z-index: 2;
+    }
+}
+/* SKILL：スマホではバラを非表示 */
+@media screen and (max-width: 900px) {
+    .skill-rose {
+        display: none;
+    }
+}
+
+/* =========================
+   SKILL 中間サイズ調整
+   601px〜900px
+========================= */
+@media screen and (min-width: 601px) and (max-width: 900px) {
+    .skill-section {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        padding: 30px 5% 180px;
+        box-sizing: border-box;
+        background-image: url("../images/skill-bg-sp.webp");
+        background-size: 100% 100%;
+        background-position: center 20px;
+        background-repeat: no-repeat;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+    }
+
+    .skill-inner {
+        width: 100%;
+        max-width: 700px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .skill-heading {
+        text-align: center;
+        margin: 20px 0 30px;
+    }
+
+    .skill-heading h2 {
+        font-size: 42px;
+    }
+
+    .skill-heading p {
+        font-size: 16px;
+        letter-spacing: 5px;
+        margin-top: 8px;
+    }
+
+    .skill-grid {
+        width: 50%;
+        max-width: 460px;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 35px;
+        row-gap: 15px;
+        justify-items: center;
+    }
+
+    .skill-grid img {
+        display: block;
+        width: 100%;
+        max-width: 125px;
+        height: auto;
+        object-fit: contain;
+    }
+}
+
+/* =========================
+   Contact：スマホ版
+=========================
+========================= */
+@media screen and (max-width: 600px) {
+    .contact-section {
+        width: 100%;
+        min-height: 420px;
+        padding: 65px 20px 35px;
+        box-sizing: border-box;
+        background: #240605;
+        border: none;
+        border-radius: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .contact-inner {
+        width: 100%;
+        max-width: 480px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto auto auto;
+        grid-template-areas:
+            "logo logo"
+            "visual text"
+            "visual button";
+        align-items: center;
+        column-gap: 10px;
+        row-gap: 12px;
+        position: relative;
+    }
+
+    .contact-content {
+        display: contents;
+    }
+
+    .contact-logo {
+        grid-area: logo;
+        display: block;
+        width: 100%;
+        max-width: 150px;
+        height: auto;
+        margin: -5px auto 0;
+    }
+
+    .contact-content p {
+        grid-area: text;
+        margin: 0;
+        color: #fff0d0;
+        font-size: 16px;
+        line-height: 1.8;
+        text-align: left;
+        transform: translate(20px, -35px);
+        width: 115%;
+        max-width: 220px;
+    }
+
+    .contact-visual {
+        grid-area: visual;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        align-self: stretch;
+    }
+
+    .oiran-animation {
+        position: relative;
+        width: 100%;
+        max-width: 220px;
+        transform: scale(1.18);
+        transform-origin: center center;
+    }
+
+    .oiran-animation img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    .oiran-arm-fan {
+        position: absolute;
+        top: 0;
+        left: 0;
+    }
+
+    .contact-woman {
+        display: block;
+        width: 100%;
+        max-width: 200px;
+        height: auto;
+    }
+
+    .contact-button {
+        grid-area: button;
+        justify-self: start;
+        align-self: end;
+        display: inline-block;
+        margin-top: 0;
+        padding: 9px 16px;
+        border-radius: 8px;
+        color: #fff0d0;
+        background: #5a100d;
+        border: 1px solid #c99b42;
+        text-decoration: none;
+        font-size: 12px;
+        letter-spacing: 1px;
+        position: relative;
+        transition: all 0.3s ease;
+        transform: translate(20px, -140px);
+    }
+}
+
+/* Contactボタン：ホバーアニメーション */
+.contact-button {
+    transition: all 0.3s ease;
+}
+
+.contact-button::after {
+    content: "✿";
+    position: absolute;
+    right: 1px;
+    top: 50%;
+    transform: translateY(-50%) scale(0.7);
+    color: #ffb6c9;
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+.contact-button:hover {
+    color: #fff8dc;
+    background: linear-gradient(135deg, #a52a20, #7b100c, #a52a20);
+    border-color: #ffe08a;
+    outline: 1px solid #ffe08a;
+    box-shadow: 0 0 14px rgba(255, 210, 100, 0.7);
+}
+
+.contact-button:hover::after {
+    opacity: 1;
+    transform: translateY(-50%) scale(1.2) rotate(20deg);
+}
+
+/* Contact：上部のアンティーク装飾 */
+@media screen and (max-width: 600px) {
+    .contact-section {
+        position: relative;
+        overflow: hidden;
+    }
+
+    .contact-section::before {
+        content: "✧  ❀  ✧";
+        position: absolute;
+        top: 12px;
+        left: 50%;
+        transform: translateX(-50%);
+        color: #d8ad55;
+        font-size: 17px;
+        letter-spacing: 8px;
+        white-space: nowrap;
+        z-index: 3;
+    }
+
+    .contact-section::after {
+        content: "";
+        position: absolute;
+        top: 43px;
+        left: 12%;
+        width: 76%;
+        height: 1px;
+        background: linear-gradient(
+            to right,
+            transparent,
+            #d8ad55,
+            #fff0c2,
+            #d8ad55,
+            transparent
+        );
+        z-index: 3;
+    }
+}
+
+/* =================================
+   Contact スマホ版：花魁と簪の調整
+================================= */
+@media screen and (max-width: 600px) {
+    /* 女性を少し大きくする */
+    .oiran-animation {
+        width: 112%;
+        max-width: 250px;
+        transform: scale(1.18);
+        transform-origin: center center;
+        position: relative;
+    }
+
+    /* 女性画像 */
+    .oiran-base {
+        position: relative;
+        z-index: 1;
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    /* 髪の上に簪を配置 */
+    .oiran-kanzashi {
+        position: absolute;
+        width: 70%;
+        height: auto;
+        top: 7%;
+        left: 0;
+        z-index: 2;
+
+        transform-origin: 35% 15%;
+        animation: contact-kanzashi-sway 5s ease-in-out infinite;
+    }
+
+    /* 簪だけをゆっくり揺らす */
+    @keyframes contact-kanzashi-sway {
+        0%,
+        100% {
+            rotate: -1.5deg;
+        }
+
+        50% {
+            rotate: 1.5deg;
+        }
+    }
+}
+
+/* =================================
+   Contact スマホ版 最終位置調整
+================================= */
+@media screen and (max-width: 600px) {
+    /* 女性をさらに大きく */
+    .oiran-animation {
+        width: 125%;
+        max-width: 270px;
+        transform: scale(1.25);
+        transform-origin: center center;
+    }
+
+    /* 簪は少し小さくして髪に合わせる */
+    .oiran-kanzashi {
+        width: 58%;
+        top: 3%;
+        left: 0;
+    }
+
+    /* 右側の文章は現在の位置を維持 */
+    .contact-content p {
+        transform: translate(20px, -35px);
+    }
+
+    /* ボタンを文章より下に戻す */
+    .contact-button {
+        transform: translate(20px, -80px);
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .oiran-animation {
+        transform: scale(1.4);
+        transform-origin: left center;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .oiran-animation {
+        translate: -10px 0;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .oiran-animation {
+        translate: -20px 10px;
+    }
+}
+@media screen and (max-width: 600px) {
+    .contact-content p {
+        transform: translate(20px, -25px);
+    }
+
+    .contact-button {
+        transform: translate(20px, -70px);
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .contact-visual .oiran-animation .oiran-kanzashi {
+        width: 48% !important;
+        height: auto !important;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .oiran-kanzashi {
+        width: 48% !important;
+        top: -2% !important;
+        left: 10% !important;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .contact-content p {
+        color: #fff0d0;
+    }
+
+    .contact-button {
+        color: #ffe5a8;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .contact-button {
+        width: max-content;
+        min-width: 105px;
+        white-space: nowrap;
+        box-sizing: border-box;
+        padding: 9px 20px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .contact-button {
+        padding: 9px 30px 9px 18px !important;
+        white-space: nowrap;
+    }
+
+    .contact-button::after {
+        display: block !important;
+        right: 7px;
+    }
+}
+
+/* Contact：簪のゆったりした揺れ */
+@keyframes contact-kanzashi-sway {
+    0%,
+    100% {
+        transform: rotate(0deg);
+    }
+    50% {
+        transform: rotate(3deg);
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .oiran-kanzashi {
+        animation: contact-kanzashi-sway 4s ease-in-out infinite;
+        transform-origin: 50% 15%;
+    }
+}
+
+@media screen and (min-width: 901px) {
+    .contact-visual .oiran-animation {
+        width: 70% !important;
+        max-width: 420px !important;
+        margin: 0 auto;
+        transform: none;
+    }
+
+    .contact-visual .oiran-animation picture {
+        display: block;
+        width: 100%;
+    }
+
+    .contact-visual .oiran-animation img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+}
+
+@media screen and (min-width: 901px) {
+    .contact-visual .oiran-animation {
+        position: relative;
+        top: 5px;
+        left: -50px;
+    }
+}
+
+/* Contact：PC版レイアウト */
+@media screen and (min-width: 901px) {
+    .contact-section {
+        width: 100%;
+        min-height: 750px;
+        padding: 100px 5%;
+        box-sizing: border-box;
+        background: #080303;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .contact-inner {
+        width: 100%;
+        max-width: 1200px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .contact-visual {
+        display: flex;
+        justify-content: center;
+    }
+
+    .contact-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .contact-logo {
+        width: 85%;
+        max-width: 320px;
+        height: auto;
+    }
+
+    .contact-content p {
+        color: #fff0d0;
+        font-size: 22px;
+        line-height: 2;
+        margin: 30px 0;
+    }
+}
+/* Contact：PC版 簪の位置調整 */
+@media screen and (min-width: 901px) {
+    .contact-visual .oiran-animation {
+        position: relative;
+    }
+
+    .contact-visual .oiran-animation .oiran-kanzashi {
+        position: absolute;
+        width: 34% !important;
+        height: auto;
+        top: -18%;
+        left: 12%;
+        z-index: 5;
+    }
+}
+/* Contact：PC版 花魁の位置調整 */
+@media screen and (min-width: 901px) {
+    .contact-visual {
+        align-self: start;
+    }
+
+    .contact-visual .oiran-animation {
+        top: -20px;
+    }
+}
+
+/* Contact：PC版 お問い合わせボタン */
+@media screen and (min-width: 901px) {
+    .contact-button {
+        grid-column: 2;
+        justify-self: center;
+        align-self: start;
+
+        display: inline-block;
+        margin-top: -180px;
+        padding: 12px 35px;
+
+        color: #fff0d0;
+        background: #5a100d;
+        border: 1px solid #c99b42;
+        border-radius: 8px;
+
+        font-size: 16px;
+        letter-spacing: 2px;
+        text-decoration: none;
+        transform: none;
+    }
+}
+
+/* Contact：PC版 簪の最終調整 */
+@media screen and (min-width: 901px) {
+    .contact-visual .oiran-animation .oiran-kanzashi {
+        width: 40% !important;
+        height: auto;
+        top: -1%;
+        left: 18%;
+        z-index: 5;
+    }
+}
+@media screen and (min-width: 901px) {
+    .contact-visual .oiran-animation .oiran-kanzashi {
+        width: 40% !important;
+        height: auto;
+        top: -1%;
+        left: 18%;
+        z-index: 5;
+
+        animation: contact-kanzashi-sway 4s ease-in-out infinite;
+        transform-origin: 50% 15%;
+    }
+}
+
+/* Contact：PC版 右側の配置調整 */
+@media screen and (min-width: 901px) {
+    .contact-content {
+        align-self: start;
+        padding-top: 20px;
+    }
+
+    .contact-logo {
+        position: relative;
+        top: -70px;
+    }
+
+    .contact-content p {
+        white-space: nowrap;
+        font-size: 20px;
+        margin: -35px 0 25px;
+    }
+
+    .contact-button {
+        grid-column: 2;
+        justify-self: center;
+        align-self: start;
+        margin-top: 0;
+    }
+}
+@media screen and (min-width: 901px) {
+    .contact-content p br {
+        display: none;
+    }
+}
+
+/* Contact：PC版 ボタン位置の最終調整 */
+@media screen and (min-width: 901px) {
+    .contact-inner > .contact-button {
+        transform: translateY(-180px) !important;
+    }
+}
+/* PC版 About：文字と桜の重なり防止 */
+@media screen and (min-width: 901px) {
+    .about-more {
+        padding-right: 25px;
+        white-space: nowrap;
+    }
+
+    .about-more::after {
+        right: 8px;
+    }
+}
+
+/* Aboutテキスト：PC・スマホ共通のスクロール登場 */
+.about-text {
+    opacity: 0;
+}
+
+.about-text.is-visible {
+    animation: aboutTextIn 1.5s ease-out both;
+}
+
+@keyframes aboutTextIn {
+    from {
+        opacity: 0;
+        translate: 0 18px;
+    }
+
+    to {
+        opacity: 1;
+        translate: 0 0;
+    }
+}
+
+/* Contact：入るたびにロゴと文章がふわっと登場 */
+.contact-logo,
+.contact-content p {
+    opacity: 0;
+    translate: 0 18px;
+}
+
+.contact-logo.is-visible,
+.contact-content p.is-visible {
+    animation: contactTextIn 1.5s ease-out both;
+}
+
+@keyframes contactTextIn {
+    from {
+        opacity: 0;
+        translate: 0 18px;
+    }
+
+    to {
+        opacity: 1;
+        translate: 0 0;
+    }
+}
+/* About：テキストを常に表示する応急復旧 */
+.about-text {
+    opacity: 1 !important;
+    translate: 0 0 !important;
+}
+
+/* =========================
+   Contact タブレット版
+   601px〜900px
+========================= */
+@media screen and (min-width: 601px) and (max-width: 900px) {
+    .contact-section {
+        width: 100%;
+        min-height: 600px;
+        padding: 60px 5%;
+        box-sizing: border-box;
+        background: #080303;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+    }
+
+    .contact-inner {
+        width: 100%;
+        max-width: 760px;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        align-items: center;
+        gap: 25px;
+    }
+
+    .contact-visual {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-width: 0;
+    }
+
+    .oiran-animation {
+        position: relative;
+        width: 100%;
+        max-width: 330px;
+        transform: none;
+    }
+
+    .oiran-animation .oiran-base {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    .contact-visual .oiran-animation .oiran-kanzashi {
+        position: absolute;
+        width: 40% !important;
+        height: auto;
+        top: -1%;
+        left: 18%;
+        z-index: 5;
+    }
+
+    .contact-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        min-width: 0;
+    }
+
+    .contact-logo {
+        display: block;
+        position: static;
+        width: 100%;
+        max-width: 280px;
+        height: auto;
+        margin: 0 auto 20px;
+    }
+
+    .contact-content p {
+        color: #fff0d0;
+        font-size: 18px;
+        line-height: 2;
+        text-align: center;
+        white-space: normal;
+        margin: 0 0 25px;
+        transform: none;
+        width: 100%;
+    }
+
+    .contact-button {
+        grid-column: auto;
+        justify-self: center;
+        align-self: center;
+        display: inline-block;
+        width: auto;
+        min-width: 150px;
+        margin: 0;
+        padding: 12px 30px 12px 20px;
+        color: #fff0d0;
+        background: #5a100d;
+        border: 1px solid #c99b42;
+        border-radius: 8px;
+        font-size: 15px;
+        letter-spacing: 2px;
+        text-decoration: none;
+        white-space: nowrap;
+        transform: none;
+    }
+}
+/* CONTACTとフッターの境界線 */
+.site-footer {
+    border-top: 1px solid #c99b42;
+}
+
+/* =========================
+   MIKA'S PORTFOLIO FOOTER
+========================= */
+
+.site-footer {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 15px 12px 12px;
+    background-color: #4a080d;
+    border-top: 1px solid #c99b42;
+    color: #fff0d0;
+    text-align: center;
+}
+
+.site-footer .footer-inner {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.site-footer .footer-logo {
+    display: block;
+    width: 130px;
+    height: auto;
+    margin: 0 auto 5px;
+}
+
+.site-footer .footer-title {
+    margin: 0 0 4px;
+    color: #ffe09a;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.site-footer .footer-category {
+    margin: 0 0 4px;
+    color: #fff8e8;
+    font-size: 10px;
+    font-weight: 500;
+}
+
+.site-footer .footer-message {
+    margin: 0 0 12px;
+    color: #fff8e8;
+    font-size: 11px;
+    font-weight: 500;
+}
+
+.site-footer .footer-nav a {
+    display: block;
+    padding: 7px 3px;
+    border: 1px solid #d8ad55;
+    border-radius: 6px;
+    color: #ffe09a;
+    font-size: 11px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.site-footer .footer-nav a {
+    display: block;
+    padding: 7px 3px;
+    border: 1px solid #c99b42;
+    border-radius: 6px;
+    color: #d8ad55;
+    font-size: 11px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.site-footer .footer-nav a:hover {
+    background-color: #7b100c;
+    color: #fff8dc;
+    box-shadow: 0 0 10px rgba(255, 210, 100, 0.4);
+}
+
+.site-footer .footer-copy {
+    margin: 10px 0 0;
+    color: #e8c477;
+    font-size: 10px;
+    font-weight: 500;
+}
+
+/* タブレット */
+@media screen and (min-width: 601px) {
+    .site-footer .footer-logo {
+        width: 150px;
+    }
+
+    .site-footer .footer-nav {
+        grid-template-columns: repeat(5, 1fr);
+    }
+}
+
+/* PC */
+@media screen and (min-width: 901px) {
+    .site-footer {
+        padding: 18px 25px 12px;
+    }
+
+    .site-footer .footer-logo {
+        width: 160px;
+    }
+}
+
+/* =========================
+   Footer スマホ高さ調整
+========================= */
+
+@media screen and (max-width: 600px) {
+    .site-footer {
+        padding: 9px 10px 8px;
+    }
+
+    .site-footer .footer-logo {
+        width: 115px;
+        margin-bottom: 2px;
+    }
+
+    .site-footer .footer-title {
+        margin-bottom: 2px;
+        font-size: 13px;
+    }
+
+    .site-footer .footer-category {
+        margin-bottom: 2px;
+        font-size: 9px;
+    }
+
+    .site-footer .footer-message {
+        margin-bottom: 8px;
+        font-size: 10px;
+    }
+
+    .site-footer .footer-nav {
+        gap: 5px;
+        padding: 8px 0;
+    }
+
+    .site-footer .footer-nav a {
+        padding: 5px 3px;
+    }
+
+    .site-footer .footer-copy {
+        margin-top: 7px;
+    }
+}
+
+/* =========================
+   Footer スマホ最終調整
+   600px以下
+========================= */
+
+@media screen and (max-width: 600px) {
+    .site-footer {
+        padding: 8px 10px 9px;
+        background-color: #4a080d;
+        border-top: 1px solid #c99b42;
+    }
+
+    /* ロゴ */
+    .site-footer .footer-logo {
+        width: 110px;
+        margin: 0 auto 2px;
+    }
+
+    /* ブランド名 */
+    .site-footer .footer-title {
+        margin: 0 0 2px;
+        font-size: 13px;
+        line-height: 1.4;
+    }
+
+    /* ジャンル */
+    .site-footer .footer-category {
+        margin: 0 0 2px;
+        font-size: 9px;
+        line-height: 1.4;
+    }
+
+    /* キャッチコピー */
+    .site-footer .footer-message {
+        margin: 0 0 7px;
+        font-size: 10px;
+        line-height: 1.5;
+    }
+
+    /* ナビゲーション */
+    .site-footer .footer-nav {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 3px;
+        padding: 7px 0;
+    }
+
+    .site-footer .footer-nav a {
+        padding: 4px 2px;
+        font-size: 11px;
+        line-height: 1.4;
+        border: none;
+    }
+
+    /* コピーライト */
+    .site-footer .footer-copy {
+        margin: 7px 0 0;
+        font-size: 9px;
+        line-height: 1.4;
+    }
+}
+
+/* =========================
+   Footer ナビゲーション横並び修正
+========================= */
+
+.site-footer .footer-nav {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    align-items: center;
+    gap: 5px;
+}
+
+/* スマホは3つ＋2つ */
+@media screen and (max-width: 600px) {
+    .site-footer .footer-nav {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+/* ContactとFooterの境界線をはっきり表示 */
+.site-footer {
+    border-top: 2px solid #e8c477;
+}
+
+/* フッター下部の背景色を統一 */
+html,
+body {
+    background-color: #4a080d;
+}
+
+.site-footer {
+    background-color: #4a080d;
+}
+
+/* フッター：ロゴと文章を横並び */
+.site-footer .footer-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.site-footer .footer-logo {
+    margin: 0;
+}
+
+.site-footer .footer-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+    gap: 4px;
+}
+
+/* スマホ */
+@media screen and (max-width: 600px) {
+    .site-footer .footer-inner {
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .site-footer .footer-logo {
+        width: 95px;
+    }
+
+    .site-footer .footer-info {
+        width: calc(100% - 115px);
+    }
+
+    .site-footer .footer-nav,
+    .site-footer .footer-copy {
+        width: 100%;
+    }
+}
+/* フッター：スマホの縦の余白を調整 */
+@media screen and (max-width: 600px) {
+    .site-footer .footer-inner {
+        row-gap: 3px;
+    }
+
+    .site-footer .footer-info {
+        gap: 2px;
+    }
+
+    .site-footer .footer-message {
+        margin-bottom: 0;
+    }
+
+    .site-footer .footer-nav {
+        padding: 3px 0;
+        gap: 3px;
+    }
+
+    .site-footer .footer-copy {
+        margin-top: 4px;
+    }
+}
+/* =========================
+   Footer PC版：ゴールドの光
+========================= */
+
+@media screen and (min-width: 901px) {
+    .site-footer {
+        position: relative;
+        overflow: hidden;
+
+        background:
+            radial-gradient(
+                ellipse at 50% 35%,
+                rgba(201, 155, 66, 0.2) 0%,
+                rgba(201, 155, 66, 0.08) 35%,
+                transparent 72%
+            ),
+            #4a080d;
+    }
+
+    .site-footer .footer-inner {
+        position: relative;
+        z-index: 1;
+    }
+}
+
+/* =========================
+   Footer スマホ版レイアウト復旧
+========================= */
+
+@media screen and (max-width: 600px) {
+    .site-footer .footer-inner {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 5px 10px;
+    }
+
+    .site-footer .footer-logo {
+        flex: 0 0 95px;
+        width: 95px;
+        margin: 0;
+    }
+
+    .site-footer .footer-info {
+        flex: 1 1 0;
+        min-width: 0;
+        width: auto;
+        text-align: left;
+        gap: 2px;
+    }
+
+    .site-footer .footer-title {
+        font-size: 12px;
+        margin: 0 0 2px;
+    }
+
+    .site-footer .footer-category {
+        font-size: 9px;
+        margin: 0 0 2px;
+    }
+
+    .site-footer .footer-message {
+        font-size: 10px;
+        margin: 0;
+    }
+
+    .site-footer .footer-nav,
+    .site-footer .footer-copy {
+        flex: 0 0 100%;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .site-footer .footer-nav {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        padding: 7px 0;
+        gap: 3px;
+    }
+}
+
+/* =========================
+   Footer PC版 最終レイアウト
+   901px以上
+========================= */
+
+@media screen and (min-width: 901px) {
+    .site-footer {
+        width: calc(100% - 32px);
+        max-width: 1400px;
+        margin: 20px auto;
+        padding: 25px 30px 18px;
+        box-sizing: border-box;
+        border: none;
+        border-radius: 20px;
+        overflow: hidden;
+
+        /* ワインレッド＋中央のゴールドの光 */
+        background:
+            radial-gradient(
+                ellipse at 50% 35%,
+                rgba(255, 210, 110, 0.24) 0%,
+                rgba(201, 155, 66, 0.1) 38%,
+                transparent 75%
+            ),
+            #4a080d;
+    }
+
+    /* 上段：左にロゴ、右に文章 */
+    .site-footer .footer-inner {
+        display: grid;
+        grid-template-columns: 280px minmax(0, 1fr);
+        grid-template-rows: auto auto auto;
+        align-items: center;
+        column-gap: 45px;
+        row-gap: 0;
+        max-width: none;
+    }
+
+    .site-footer .footer-logo {
+        grid-column: 1;
+        grid-row: 1;
+        width: 240px;
+        margin: 0;
+    }
+
+    .site-footer .footer-info {
+        grid-column: 2;
+        grid-row: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        text-align: left;
+        gap: 12px;
+    }
+
+    .site-footer .footer-title {
+        font-size: 25px;
+        margin: 0;
+    }
+
+    .site-footer .footer-category {
+        font-size: 17px;
+        margin: 0;
+    }
+
+    .site-footer .footer-message {
+        font-size: 16px;
+        margin: 0;
+    }
+
+    /* 下段：金色の線とナビ */
+    .site-footer .footer-nav {
+        grid-column: 1 / -1;
+        grid-row: 2;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 28px;
+
+        margin-top: 30px;
+        padding: 28px 0 18px;
+        border-top: 1px solid #c99b42;
+        border-bottom: none;
+    }
+
+    .site-footer .footer-nav a {
+        display: inline-block;
+        padding: 5px;
+        border: none;
+        border-radius: 0;
+        background: none;
+        color: #ffe09a;
+        font-size: 19px;
+        font-weight: bold;
+    }
+
+    .site-footer .footer-nav a:hover {
+        background: none;
+        color: #ffffff;
+        box-shadow: none;
+        text-shadow: 0 0 8px #ffe09a;
+    }
+
+    /* コピーライト */
+    .site-footer .footer-copy {
+        grid-column: 1 / -1;
+        grid-row: 3;
+        margin: 0;
+        text-align: center;
+        font-size: 15px;
+    }
+}
+
+@media screen and (min-width: 901px) {
+    .site-footer .footer-info {
+        align-items: center;
+        text-align: center;
+    }
+}
+@media screen and (min-width: 901px) {
+    .site-footer .footer-info {
+        transform: translateX(-150px);
+    }
+}
+/* PC版 Footer ナビ ホバー演出 */
+@media screen and (min-width: 901px) {
+    .site-footer .footer-nav a {
+        position: relative;
+        transition:
+            color 0.3s ease,
+            text-shadow 0.3s ease;
+    }
+
+    .site-footer .footer-nav a::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -5px;
+        width: 0;
+        height: 2px;
+        background: #ffe09a;
+        box-shadow: 0 0 8px #d8ad55;
+        transition: width 0.3s ease;
+    }
+
+    .site-footer .footer-nav a:hover {
+        color: #ffffff;
+        text-shadow: 0 0 10px #ffe09a;
+    }
+
+    .site-footer .footer-nav a:hover::after {
+        width: 100%;
+    }
+}
+/* PC版：ContactとFooterの間隔を縮める */
+@media screen and (min-width: 901px) {
+    .contact-section {
+        min-height: 600px;
+        padding: 60px 5% 40px;
+    }
+
+    .site-footer {
+        margin-top: 5px;
+    }
+}
+/* PC版：ContactとFooterの間隔をさらに縮める */
+@media screen and (min-width: 901px) {
+    .contact-section {
+        min-height: 420px;
+        padding: 80px 5% 0px;
+    }
+
+    .site-footer {
+        margin-top: 5px;
+    }
+}
+
+/* スマホ用：ヘッダーナビに金色の下線 */
+@media screen and (max-width: 600px) {
+    .header-nav a {
+        position: relative;
+        text-decoration: none;
+    }
+
+    .header-nav a::after {
+        content: "";
+        position: absolute;
+        left: 12px;
+        bottom: 5px;
+        width: 0;
+        height: 1px;
+        background: #e8c477;
+        box-shadow: 0 0 6px rgba(232, 196, 119, 0.8);
+        transition: width 0.35s ease;
+    }
+
+    .header-nav a:hover::after,
+    .header-nav a:focus-visible::after,
+    .header-nav a:active::after {
+        width: calc(100% - 24px);
+    }
+}
+/* =========================
+   Footer ナビゲーション：下線アニメーション
+========================= */
+
+.site-footer .footer-nav a {
+    position: relative;
+}
+
+.site-footer .footer-nav a::after {
+    content: "";
+    position: absolute;
+    left: 15%;
+    bottom: 4px;
+    width: 0;
+    height: 1px;
+    background-color: #ffe09a;
+    box-shadow: 0 0 6px rgba(255, 224, 154, 0.7);
+    transition: width 0.35s ease;
+}
+
+.site-footer .footer-nav a:hover::after,
+.site-footer .footer-nav a:focus-visible::after,
+.site-footer .footer-nav a:active::after {
+    width: 70%;
+}
+
+/* PC版：ContactとFooterの間隔をさらに縮める */
+@media screen and (min-width: 901px) {
+    .contact-section {
+        padding-bottom: 0;
+    }
+
+    .site-footer {
+        margin-top: 0;
+    }
+}
+
+/* 中間サイズ：WorksとSkillの境目 */
+@media screen and (min-width: 601px) and (max-width: 900px) {
+    .skill-section {
+        border-top: 20px solid #080403;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .skill-section {
+        margin-top: 0;
+        border-top: 10px solid #080403;
+    }
+}
+
+/* スマホ版：ContactとFooterの横幅をSkillに合わせる */
+
+/* スマホ版：ContactとFooterの背景色を統一 */
+@media screen and (max-width: 600px) {
+    .site-footer {
+        background-color: #240605;
+    }
+}
+/* スマホ版：3セクションの背景幅を統一 */
+@media screen and (max-width: 600px) {
+    .contact-section {
+        width: 100%;
+        background-color: #080403;
+        background-image: linear-gradient(
+            to right,
+            transparent 3%,
+            #240605 3%,
+            #240605 97%,
+            transparent 97%
+        );
+    }
+
+    .site-footer {
+        border-top: none !important;
+
+        background-color: #080403;
+
+        background-image:
+            linear-gradient(#e8c477, #e8c477),
+            linear-gradient(
+                to right,
+                #080403 0%,
+                #4a080d 3%,
+                #4a080d 97%,
+                #080403 100%
+            );
+
+        background-size:
+            94% 2px,
+            100% 100%;
+
+        background-position:
+            center top,
+            center;
+
+        background-repeat: no-repeat;
+    }
+}
+@media screen and (max-width: 600px) {
+    .contact-section {
+        margin-top: 0;
+        border-top: 6px solid #080403 !important;
+    }
+}

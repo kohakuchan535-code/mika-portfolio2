@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <title>Contact | MIKA'S PORTFOLIO</title>
+
+        <link rel="stylesheet" href="css/contact-detail-mobile.css" />
+        <link rel="stylesheet" href="css/contact-detail-pc.css" />
+    </head>
+
+    <body>
+        <header class="detail-header">
+            <a href="index.html" class="detail-logo">MIKA'S PORTFOLIO</a>
+
+            <button
+                id="menuButton"
+                class="menu-button"
+                aria-label="メニュー"
+                aria-expanded="false"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav id="headerNav" class="header-nav">
+                <a href="index.html">Home</a>
+                <a href="index.html#about">About</a>
+                <a href="index.html#works">Works</a>
+                <a href="index.html#skill">Skill</a>
+                <a href="index.html#contact">Contact</a>
+            </nav>
+        </header>
+
+        <main class="contact-main">
+            <div class="contact-content">
+                <h1>CONTACT</h1>
+                <p class="contact-subtitle">お問い合わせ</p>
+
+                <!-- 準備中のお知らせ -->
+                <section class="contact-notice">
+                    <h2>お問い合わせフォーム準備中</h2>
+                    <p>
+                        現在、お問い合わせフォームの公開準備を進めております。
+                    </p>
+                    <p>受付開始まで、今しばらくお待ちください。</p>
+                </section>
+
+                <!-- お問い合わせフォーム -->
+                <section class="contact-form-area">
+                    <h2>お問い合わせフォーム</h2>
+
+                    <form class="contact-form">
+                        <label for="company">企業名・団体名（任意）</label>
+                        <input type="text" id="company" disabled />
+
+                        <label for="name">お名前 <span>必須</span></label>
+                        <input type="text" id="name" disabled />
+
+                        <label for="email">メールアドレス（任意）</label>
+                        <input type="email" id="email" disabled />
+
+                        <label for="phone">電話番号 <span>必須</span></label>
+                        <input type="tel" id="phone" disabled />
+
+                        <label for="message"
+                            >お問い合わせ内容 <span>必須</span></label
+                        >
+                        <textarea id="message" rows="6" disabled></textarea>
+                    </form>
+                </section>
+
+                <a href="index.html#contact" class="contact-back-button">
+                    ＜ 一覧に戻る
+                </a>
+            </div>
+        </main>
+
+        <script>
+            const menuButton = document.getElementById("menuButton");
+            const headerNav = document.getElementById("headerNav");
+
+            menuButton.addEventListener("click", function () {
+                const isOpen = headerNav.classList.toggle("open");
+                menuButton.setAttribute("aria-expanded", isOpen);
+            });
+
+            headerNav.querySelectorAll("a").forEach(function (link) {
+                link.addEventListener("click", function () {
+                    headerNav.classList.remove("open");
+                    menuButton.setAttribute("aria-expanded", "false");
+                });
+            });
+        </script>
+    </body>
+</html>

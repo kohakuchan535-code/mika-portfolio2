@@ -1,0 +1,205 @@
+/* =====================================
+   Contact detail：PC版
+   769px以上
+===================================== */
+
+@media screen and (min-width: 769px) {
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        background: #080303;
+        color: #fff0c2;
+        font-family: sans-serif;
+    }
+
+    /* ヘッダー */
+    .detail-header {
+        height: 82px;
+        padding: 0 45px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background: #080303;
+        border-bottom: 1px solid #8c642d;
+    }
+
+    .detail-logo {
+        color: #e9bd60;
+        font-size: 19px;
+        font-weight: bold;
+        letter-spacing: 1px;
+        text-decoration: none;
+    }
+
+    .menu-button {
+        display: none !important;
+    }
+
+    .header-nav {
+        display: flex;
+        align-items: center;
+        gap: 28px;
+    }
+
+    .header-nav a {
+        position: relative;
+        color: #e8c477;
+        font-size: 17px;
+        text-decoration: none;
+        transition: 0.35s ease;
+    }
+
+    .header-nav a:hover {
+        color: #ffb6cf;
+        text-shadow: 0 0 9px #e8c477;
+        transform: translateY(-3px);
+    }
+
+    /* メイン */
+    .contact-main {
+        min-height: calc(100svh - 82px);
+        padding: 45px 30px 60px;
+        background: #080303;
+    }
+
+    .contact-content {
+        width: 100%;
+        max-width: 620px;
+        margin: 0 auto;
+    }
+
+    /* タイトル */
+    .contact-content h1 {
+        margin: 0;
+        color: #e9bd60;
+        font-size: 54px;
+        text-align: center;
+        letter-spacing: 4px;
+    }
+
+    .contact-subtitle {
+        margin: 10px 0 35px;
+        color: #e9bd60;
+        font-size: 20px;
+        text-align: center;
+    }
+
+    /* 準備中のお知らせ */
+    .contact-notice {
+        margin-bottom: 35px;
+        padding: 28px 30px;
+        text-align: center;
+        background: rgba(65, 15, 12, 0.7);
+        border: 1px solid #c99b42;
+        border-radius: 14px;
+    }
+
+    .contact-notice h2 {
+        margin: 0 0 16px;
+        color: #e9bd60;
+        font-size: 23px;
+    }
+
+    .contact-notice p {
+        margin: 9px 0;
+        color: #fff0c2;
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    /* フォームエリア */
+    .contact-form-area {
+        padding: 22px 28px;
+        background: rgba(35, 5, 5, 0.92);
+        border: 1px solid #c99b42;
+        border-radius: 14px;
+    }
+
+    .contact-form-area h2 {
+        margin: 0 0 30px;
+        color: #e9bd60;
+        font-size: 25px;
+        text-align: center;
+    }
+
+    .contact-form {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .contact-form label {
+        margin-top: 12px;
+        color: #fff0c2;
+        font-size: 15px;
+        font-weight: bold;
+    }
+
+    .contact-form label span {
+        margin-left: 8px;
+        color: #ffb6c9;
+        font-size: 12px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        width: 100%;
+        padding: 14px;
+        color: #fff0c2;
+        background: #321713;
+        border: 1px solid #98734a;
+        border-radius: 6px;
+        font: inherit;
+        opacity: 0.7;
+    }
+
+    .contact-form input:disabled,
+    .contact-form textarea:disabled {
+        cursor: not-allowed;
+    }
+
+    .contact-form textarea {
+        resize: vertical;
+    }
+
+    /* 戻るボタン */
+    .contact-back-button {
+        position: relative;
+        display: block;
+        width: fit-content;
+        margin: 40px auto 0;
+        padding: 13px 38px;
+        color: #fff0c2;
+        text-decoration: none;
+        background: #74120f;
+        border: 2px solid #e9bd60;
+        border-radius: 40px;
+        transition: 0.3s ease;
+    }
+
+    .contact-back-button:hover {
+        color: #fff8dc;
+        background: linear-gradient(135deg, #a52a20, #7b100c, #a52a20);
+        border-color: #ffe08a;
+        box-shadow: 0 0 14px rgba(255, 210, 100, 0.7);
+    }
+
+    .contact-back-button::after {
+        content: "✿";
+        position: absolute;
+        right: 8px;
+        top: 50%;
+        transform: translateY(-50%) scale(0.7);
+        color: #ffb6c9;
+        opacity: 0;
+        transition: all 0.3s ease;
+    }
+
+    .contact-back-button:hover::after {
+        opacity: 1;
+        transform: translateY(-50%) scale(1.2) rotate(20deg);
+    }
+}

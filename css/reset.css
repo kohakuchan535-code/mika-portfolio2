@@ -1,0 +1,23 @@
+/* 全体の基本設定 */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* 画像のはみ出し防止 */
+img {
+    max-width: 100%;
+    height: auto;
+    vertical-align: bottom;
+}
+
+/* フォームの文字設定 */
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}

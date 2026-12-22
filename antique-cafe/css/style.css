@@ -1,0 +1,2093 @@
+@charset "UTF-8";
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    vertical-align: bottom;
+}
+img {
+    width: 100%;
+    border-radius: 30px;
+}
+
+body {
+    background-color: rgb(234, 202, 163);
+}
+main,
+footer {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+/* header開始*/
+header {
+    background-color: bisque;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    align-items: center;
+    max-width: 1200px;
+}
+h1 {
+    width: 250px;
+}
+nav ul {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    list-style: none;
+    font-family: "Great Vibes", cursive, serif;
+    align-items: center;
+    font-weight: 600;
+    font-size: 20px;
+}
+a {
+    color: #5b3824;
+}
+.btn {
+    background-color: rgb(231, 202, 133);
+    padding: 10px;
+    position: relative;
+    top: -4px;
+}
+/* header終わり */
+
+/* main section 始まり */
+.sab-hero {
+    display: flex;
+    max-width: 1200px;
+}
+.sab-hero p {
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+    font-size: 18px;
+    padding: 5px;
+    text-align: center;
+}
+h2 {
+    color: brown;
+    font-family: "Zen Antique", serif;
+    color: #5b2424;
+    page-orientation: rotate-right;
+    font-size: 30px;
+    padding: 40px;
+    letter-spacing: 3px;
+}
+
+.sab-left {
+    color: brown;
+    font-family: "Zen Antique", serif;
+    color: #5b2424;
+    font-size: 16px;
+    margin: 0 20px;
+}
+.sab-rigth {
+    color: brown;
+    font-family: "Zen Antique", serif;
+    color: #5b2424;
+    font-size: 16px;
+    margin: 25px;
+}
+
+.hero h2 {
+    text-align: center;
+    font-size: 40px;
+}
+.hero {
+    background-image: url(../img/antique-lace2-bg.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: auto;
+    width: 100%;
+    padding-bottom: 40px;
+}
+/* Ｍｅｎｕ始まり -------------------------------------------------------------------------------*/
+
+.cofee {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    margin: 0 20px;
+    align-items: stretch;
+    max-width: 1200px;
+    gap: 30px;
+}
+
+.cofee-rigft {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 93%;
+    gap: 30px;
+}
+
+section.menu {
+    background-image: url(../img/antique-lace2-bg.webp);
+    padding: 25px;
+}
+
+.cofee-left img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3/4;
+    object-fit: cover;
+    display: block;
+    margin-top: 8vh;
+}
+
+.cofee-rigft img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.top-item {
+    margin-top: 55px;
+}
+
+.price h3 {
+    font-family: "Zen Antique", serif;
+    color: #5b2424;
+
+    font-size: 18px;
+    margin: 5px;
+    text-align: center;
+    letter-spacing: 2px;
+}
+.price p {
+    font-family: "Lora", serif;
+    font-optical-sizing: auto;
+    font-weight: normal;
+    color: rgb(88, 2, 2);
+    font-weight: bold;
+    text-align: right;
+    letter-spacing: 2px;
+}
+/* Menu終わり -----------------------------------------------------------------------*/
+
+/* fotter開始 */
+
+/* ここから予約シート */
+.reservation-body {
+    background-color: #f29c9c;
+    width: 100%;
+}
+
+.reservation {
+    max-width: 1200px;
+    background-size: cover;
+    background-position: center;
+    background-image: url(../img/antique-cafe-pink-background.png);
+    margin: 0 auto;
+}
+.reservation-top {
+    font-family: "Zen Antique", serif;
+    color: #5b2424;
+    font-weight: bold;
+    text-align: center;
+    padding: 10px;
+}
+
+.reservation-form {
+    display: flex;
+    flex-direction: column;
+
+    max-width: 560px;
+    margin: 10px auto;
+    box-sizing: border-box;
+    padding: 30px;
+    background-color: #f7ead5;
+    border: 1px solid #c9a875;
+    border-radius: 8px;
+}
+
+.reservation-form label {
+    font-size: 18px;
+    font-family: "Zen Antique", serif;
+    color: #5b2424;
+    font-weight: bold;
+}
+
+.reservation-form input,
+.reservation-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    max-width: 100%;
+    padding: 10px;
+    border: 1px solid #b89b83;
+    border-radius: 8px;
+}
+
+.reservation-form label {
+    margin-top: 25px;
+    margin-bottom: 5px;
+}
+.reservation-form input,
+.reservation-form textarea {
+    padding: 10px;
+    border: 1px solid #b89b83;
+    border-radius: 5px;
+    color: #5b2424;
+}
+.reservation-top h1 {
+    text-align: center;
+    width: 100%;
+    margin-bottom: 10px;
+}
+.reservation-form button {
+    margin-top: 30px;
+    padding: 8px 25px;
+    font-size: 14px;
+    width: 200px;
+    align-items: center;
+    align-self: center;
+    background-color: rgba(139, 107, 74, 0.5);
+    color: white;
+    font-family: "Zen Antique", serif;
+    font-size: 16px;
+    font-weight: bold;
+}
+.reservation-form button {
+    background-color: #5b2424;
+    color: #fffaf1;
+    border: 2px solid #c9a875;
+    border-radius: 25px;
+    cursor:
+        url("../img/cursor-heart-32.png") 16 16,
+        auto;
+}
+.reservation-form button:hover {
+    transform: translateY(-8px);
+    background-color: #8b5a4a;
+    box-shadow: 0 5px 5px rgba(91, 36, 36, 0.3);
+    color: #f5d6a5;
+}
+.reservation-form input:focus,
+.reservation-form textarea:focus {
+    outline: none;
+    border: 2px solid #8b5a4a;
+}
+
+.reservation-form input::placeholder,
+.reservation-form textarea::placeholder {
+    color: #a58b75;
+    font-family: "Zen Antique", serif;
+}
+
+.reservation-top h3 {
+    font-size: 24px;
+    margin-top: 20px;
+}
+/* 予約シート終わり */
+
+/* 予約 完了メッセージ始まり*/
+.thank-you h2 {
+    font-family: "Zen Antique", serif;
+    color: #5b2424;
+    font-size: 30px;
+    text-align: center;
+}
+
+.thank-form {
+    max-width: 1200px;
+    background-image: url(../img/antique-lace2-bg.webp);
+    width: 100%;
+    height: 120vh;
+    margin: 0 auto;
+}
+
+.thanyou-body {
+    background-color: #f29c9c;
+    width: 100%;
+}
+
+.message-thank p {
+    font-family: "Zen Antique", serif;
+    color: #5b2424;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    line-height: 4;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.message-top a {
+    font-family: "Zen Antique", serif;
+    color: #3e2602;
+    font-size: 16px;
+    font-weight: bold;
+    display: block;
+    text-align: center;
+    margin-top: 80px;
+    padding: 10px;
+}
+
+.message-top {
+    background-color: #e6b15b;
+    width: 250px;
+    margin-left: 40%;
+    border-radius: 50px;
+}
+
+.message-top h3 {
+    font-family: "Zen Antique", serif;
+    color: #5b2424;
+    font-size: 18px;
+    font-weight: 800;
+    text-align: end;
+    margin-right: 150px;
+    margin-top: 30px;
+}
+header {
+    position: relative;
+    top: auto;
+
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.food-title {
+    font-family: "Zen Antique", serif;
+    color: #5b2424;
+    font-size: 26px;
+    text-align: center;
+    margin-top: 25vh;
+    letter-spacing: 40px;
+    background-color: bisque;
+    width: 100%;
+    border-radius: 30px;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+/* 予約 完了メッセージ終わり */
+
+/* メディアクエリ開始 */
+
+@media (max-width: 767px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+    h1 {
+        font-size: 26px;
+        width: 200px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        padding-top: 15px;
+        font-size: 14px;
+        gap: 15px;
+        align-items: center;
+    }
+
+    .price h3 {
+        font-size: 16px;
+        margin-top: 0;
+    }
+
+    p {
+        font-size: 14px;
+    }
+
+    header {
+        flex-direction: column;
+    }
+
+    .cofee {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin: 0;
+    }
+
+    .cofee-rigft {
+        display: grid;
+        grid-template-columns: 1fr;
+        margin-left: 8px;
+        margin-top: 0;
+    }
+    .cofee-left img {
+        margin-top: 40px;
+        width: 290px;
+        margin-left: 16px;
+    }
+
+    .cofee-rigft img {
+        margin-top: 10px;
+        object-fit: contain;
+        border-radius: 30px;
+        overflow: hidden;
+    }
+
+    .price p {
+        text-align: center;
+        font-size: 12px;
+    }
+
+    .price h3 {
+        font-size: 14px;
+    }
+
+    .top-item {
+        margin: 0;
+    }
+    .hero {
+        height: auto;
+    }
+    .hero h2 {
+        font-size: 26px;
+        text-align: center;
+    }
+
+    .sab-hero {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .sab-left,
+    .sab-rigth {
+        width: 100%;
+        margin: 0;
+    }
+
+    .sab-left img,
+    .sab-rigth img {
+        display: block;
+        margin-top: 0;
+    }
+
+    .sab-left a,
+    .sab-rigth a {
+        display: block;
+        width: 100%;
+        margin-left: 15px;
+    }
+
+    .sab-left p,
+    .sab-rigth p {
+        font-size: 16px;
+        text-align: center;
+        margin-bottom: 15px;
+    }
+
+    main {
+        width: 100%;
+        max-width: none;
+    }
+    .hero img {
+        width: 300px;
+        margin-left: 22px;
+    }
+
+    /* スマホ予約フォーム */
+
+    .reservation-body {
+        width: 100%;
+    }
+    .reservation-form {
+        width: 90%;
+        font-size: 16px;
+        padding-top: 0;
+        margin-top: 10px;
+    }
+    .reservation {
+        width: 90%;
+    }
+    .reservation-top p {
+        font-size: 12px;
+    }
+
+    .reservation-top h3 {
+        font-size: 18px;
+    }
+
+    .reservation-top h1 {
+        font-size: 24px;
+    }
+    .reservation-form input,
+    .reservation-form textarea {
+        font-size: 16px;
+    }
+    .reservation-form button {
+        width: 100px;
+        font-size: 14px;
+        padding: 10px;
+    }
+    .reservation-form input::placeholder,
+    .reservation-form textarea::placeholder {
+        font-size: 14px;
+    }
+    .reservation-form label {
+        font-size: 14px;
+        font-family: "Zen Antique", serif;
+        color: #5b2424;
+        font-weight: normal;
+    }
+
+    /* スマホ予約フォーム終了 */
+
+    /* 予約完了ホーム */
+    .thank-you h2 {
+        font-size: 22px;
+        line-height: 1.8;
+    }
+
+    .thank-form {
+        width: 100%;
+        height: auto;
+        padding: 30px 15px;
+        box-sizing: border-box;
+        background-size: cover;
+        background-position: center;
+        min-height: 100vh;
+        box-sizing: border-box;
+    }
+
+    .message-thank p {
+        font-size: 13px;
+        letter-spacing: 2px;
+        text-align: center;
+        margin-top: 10px;
+        line-height: 2.2;
+        margin-top: 25px;
+    }
+    .message-top {
+        width: 150px;
+        margin-left: 100px;
+    }
+    .food-title {
+        font-size: 18px;
+        letter-spacing: 10px;
+        margin-top: 50px;
+    }
+    .message-top a {
+        font-size: 12px;
+    }
+}
+
+/* ハンバーガーボタン */
+.menu-button {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.menu-button span {
+    display: block;
+    width: 28px;
+    height: 2px;
+    background-color: #5b3824;
+    margin: 6px 0;
+}
+
+/* スマホ表示 */
+@media (max-width: 767px) {
+    header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .menu-button {
+        display: block;
+    }
+
+    header nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: 100%;
+        background-color: bisque;
+        padding: 20px;
+    }
+
+    header nav.active {
+        display: block;
+    }
+
+    header nav ul {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+/* =================================
+   アンティーク風ハンバーガーメニュー
+================================= */
+
+/* 三本線の基本デザイン */
+.site-header .menu-button {
+    position: relative;
+    z-index: 1002;
+    padding: 8px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.site-header .menu-button span {
+    display: block;
+    width: 25px;
+    height: 2px;
+    margin: 6px 0;
+    background-color: #68452e;
+    border-radius: 2px;
+    transition:
+        transform 0.4s ease,
+        background-color 0.4s ease,
+        width 0.4s ease;
+}
+
+/* マウスを乗せたとき */
+.site-header .menu-button:hover span {
+    background-color: #b18a45;
+}
+
+.site-header .menu-button:hover span:nth-child(2) {
+    width: 18px;
+}
+
+/* メニューを開いたとき：三本線を×に */
+.site-header .menu-button[aria-expanded="true"] span {
+    background-color: #a47b36;
+}
+
+.site-header .menu-button[aria-expanded="true"] span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
+
+.site-header .menu-button[aria-expanded="true"] span:nth-child(2) {
+    opacity: 0;
+}
+
+.site-header .menu-button[aria-expanded="true"] span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+}
+
+/* スマホ用メニューの動き */
+@media (max-width: 767px) {
+    .site-header nav#siteNav {
+        display: block;
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-10px);
+        pointer-events: none;
+        transition:
+            opacity 0.4s ease,
+            transform 0.4s ease,
+            visibility 0.4s ease;
+    }
+
+    .site-header nav#siteNav.active {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+        pointer-events: auto;
+    }
+}
+/* =================================
+   アンティーク風 ナビゲーション演出
+================================= */
+
+/* メニューの文字 */
+.site-header nav#siteNav a {
+    position: relative;
+    display: inline-block;
+    color: #68452e;
+    text-decoration: none;
+    transition:
+        color 0.35s ease,
+        transform 0.35s ease;
+}
+
+/* ゴールドの下線 */
+.site-header nav#siteNav ul li a:not(.btn)::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 1px;
+    background: #b18a45;
+    transition: width 0.35s ease;
+}
+
+/* ホバー時 */
+.site-header nav#siteNav ul li a:not(.btn):hover {
+    color: #b18a45;
+    transform: translateY(-2px);
+}
+
+.site-header nav#siteNav ul li a:not(.btn):hover::after {
+    width: 100%;
+}
+
+/* タップした瞬間 */
+.site-header nav#siteNav ul li a:active {
+    color: #b18a45;
+    transform: scale(0.96);
+}
+
+/* Reservationボタン */
+.site-header nav#siteNav a.btn {
+    transition:
+        background-color 0.35s ease,
+        color 0.35s ease,
+        box-shadow 0.35s ease,
+        transform 0.35s ease;
+}
+
+.site-header nav#siteNav a.btn:hover {
+    background-color: #b18a45;
+    color: #fff8e9;
+    box-shadow: 0 3px 10px rgba(91, 56, 36, 0.2);
+    transform: translateY(-2px);
+}
+
+.site-header nav#siteNav a.btn:active {
+    transform: translateY(1px);
+}
+/* スマホ版：Reservationを通常メニューに統一 */
+@media (max-width: 767px) {
+    .site-header nav#siteNav a.btn {
+        background: transparent;
+        color: #68452e;
+        padding: 0;
+        box-shadow: none;
+        top: 0;
+        border: none;
+    }
+
+    .site-header nav#siteNav a.btn::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -5px;
+        width: 0;
+        height: 1px;
+        background: #b18a45;
+        transition: width 0.35s ease;
+    }
+
+    .site-header nav#siteNav a.btn:hover::after {
+        width: 100%;
+    }
+}
+/* スマホ版：ヘッダーロゴを小さく中央に */
+@media (max-width: 767px) {
+    .site-header {
+        position: relative;
+        min-height: 75px;
+    }
+
+    .site-header .header-logo {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        width: 120px;
+        margin: 0;
+    }
+
+    .site-header .header-logo img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+}
+/* スマホ版：ハンバーガーを右側に固定 */
+@media (max-width: 767px) {
+    .site-header .menu-button {
+        position: absolute;
+        right: 15px;
+        top: 50%;
+        transform: translateY(-50%);
+        z-index: 1002;
+        margin: 0;
+    }
+}
+/* =================================
+   アンティーク風 画像アニメーション
+================================= */
+
+/* 最初は少し下に配置 */
+@keyframes antique-fade-in {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ゆっくり浮き沈み */
+@keyframes antique-float {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-5px);
+    }
+}
+
+/* スマホ版 */
+@media (max-width: 767px) {
+    .hero img {
+        animation:
+            antique-fade-in 1.2s ease both,
+            antique-float 5s ease-in-out 1.2s infinite;
+    }
+
+    .sab-left img {
+        animation: antique-fade-in 1.3s ease both;
+        animation-delay: 0.4s;
+    }
+
+    .sab-rigth img {
+        animation: antique-fade-in 1.3s ease both;
+        animation-delay: 0.8s;
+    }
+}
+
+/* 動きを控えたい設定の端末ではアニメーションを停止 */
+@media (prefers-reduced-motion: reduce) {
+    .hero img,
+    .sab-left img,
+    .sab-rigth img {
+        animation: none;
+    }
+}
+/* =================================
+   ヒーロー文字のフェードイン
+================================= */
+
+@keyframes antique-text-in {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 767px) {
+    .hero h2 {
+        animation: antique-text-in 1.2s ease both;
+    }
+
+    .hero p {
+        animation: antique-text-in 1.2s ease both;
+        animation-delay: 0.4s;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hero h2,
+    .hero p {
+        animation: none;
+    }
+}
+/* スクロールでふわっと表示 */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition:
+        opacity 1s ease,
+        transform 1s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* フードメニュー：アンティーク文字デザイン */
+.food-title {
+    font-family: "Cormorant Garamond", "Noto Serif JP", serif;
+    color: #68452e;
+    font-size: 32px;
+    font-weight: 600;
+    letter-spacing: 7px;
+    text-align: center;
+    position: relative;
+    width: fit-content;
+    margin: 0 auto 35px;
+    padding: 12px 25px;
+}
+
+/* タイトルの上下に飾り線 */
+.food-title::before,
+.food-title::after {
+    content: "";
+    display: block;
+    width: 70%;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #b18a45, transparent);
+    margin: 0 auto;
+}
+
+.food-title::before {
+    margin-bottom: 10px;
+}
+
+.food-title::after {
+    margin-top: 10px;
+}
+
+/* 商品説明 */
+.price h3 {
+    font-family: "Noto Serif JP", serif;
+    color: #68452e;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    line-height: 1.9;
+}
+
+/* 商品名・価格 */
+.price p {
+    font-family: "Noto Serif JP", serif;
+    color: #8a6038;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    line-height: 1.9;
+}
+
+/* スマホ版 */
+@media (max-width: 767px) {
+    .food-title {
+        font-size: 27px;
+        letter-spacing: 6px;
+        padding: 10px 20px;
+        margin-bottom: 30px;
+    }
+
+    .price h3 {
+        font-size: 13px;
+        letter-spacing: 1.5px;
+    }
+
+    .price p {
+        font-size: 14px;
+        letter-spacing: 1px;
+    }
+}
+
+/* Food Menu：クラシカルな見出し */
+.food-title {
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+
+    width: 100%;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 30px;
+    font-weight: 500;
+    letter-spacing: 5px;
+    color: #68452e;
+    text-align: center;
+
+    padding: 12px 0;
+    margin: 0 auto 35px;
+}
+
+/* 上下のアンティーク調の飾り線 */
+.food-title::before,
+.food-title::after {
+    content: "";
+    display: block;
+    width: 110px;
+    height: 1px;
+    margin-left: auto;
+    margin-right: auto;
+    background: #b18a45;
+}
+
+.food-title::before {
+    margin-bottom: 12px;
+}
+
+.food-title::after {
+    margin-top: 12px;
+}
+
+@media (max-width: 767px) {
+    .food-title {
+        font-size: 27px;
+        letter-spacing: 5px;
+        margin-bottom: 30px;
+    }
+}
+
+/* =================================
+   Antique Cafe Footer
+================================= */
+
+footer {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 15px 20px;
+    background-color: #d29245;
+    color: #5b2424;
+    text-align: center;
+}
+
+.inner-flex {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+
+/* 地図 */
+.map-address {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+}
+
+.map-address iframe {
+    display: block;
+    width: 300px;
+    max-width: 100%;
+    height: 300px;
+    border: 2px solid #e7cda0 !important;
+    border-radius: 30px;
+    margin: 0 auto;
+}
+
+/* 住所・電話番号 */
+footer .address {
+    width: 100%;
+    margin: 0;
+    font-family: "Zen Antique", serif;
+    color: #5b2424;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    line-height: 2;
+    text-align: center;
+}
+
+footer .address p {
+    margin: 5px 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* 営業時間 */
+.footer-center {
+    margin: 0;
+    font-family: "Zen Antique", serif;
+    color: #5b2424;
+    font-size: 14px;
+    letter-spacing: 1.5px;
+}
+
+.footer-item.time {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+}
+
+.footer-item.time p {
+    margin: 0;
+    padding: 0;
+    font-size: 14px;
+}
+
+/* フッターナビ */
+.footer-ander {
+    margin: 0;
+    text-align: center;
+    font-family: "Cormorant Garamond", serif;
+}
+
+.footer-ander ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.footer-ander ul li {
+    list-style: none;
+    margin: 0;
+}
+
+.footer-ander a {
+    color: #5b2424;
+    text-decoration: none;
+    font-size: 17px;
+    letter-spacing: 2px;
+}
+
+/* 仕切り線 */
+footer hr {
+    width: 90%;
+    border: none;
+    border-top: 1px solid #8a6038;
+    margin: 25px auto;
+}
+
+/* コピーライト */
+
+footer .copyright p {
+    margin: 0;
+    padding: 5px;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: #3b170f;
+}
+/* フッターナビ：アンティーク演出 */
+.footer-ander a {
+    position: relative;
+    display: inline-block;
+    color: #5b2424;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 18px;
+    letter-spacing: 2px;
+    transition: color 0.3s ease;
+}
+
+/* ゴールドの下線 */
+.footer-ander a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0;
+    height: 1px;
+    background-color: #f3dfad;
+    transition: width 0.3s ease;
+}
+
+.footer-ander a:hover {
+    color: #fff1d2;
+}
+
+.footer-ander a:hover::after {
+    width: 100%;
+}
+
+/* タップ時 */
+.footer-ander a:active {
+    opacity: 0.7;
+}
+
+/* Food Menu PC版レイアウト修正 */
+@media (min-width: 768px) {
+    section.menu {
+        padding: 40px 30px;
+    }
+
+    .cofee {
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        grid-template-columns: 1fr 2fr;
+        gap: 30px;
+        align-items: start;
+    }
+
+    .cofee-left img {
+        margin-top: 0;
+    }
+
+    .cofee-rigft {
+        width: 100%;
+    }
+
+    .top-item {
+        margin-top: 0;
+    }
+}
+/* PC版：Reservationの背景色を外す */
+@media (min-width: 768px) {
+    .site-header nav#siteNav a.btn {
+        background: transparent;
+        color: #68452e;
+        padding: 0;
+        box-shadow: none;
+        border: none;
+        top: 0;
+    }
+
+    .site-header nav#siteNav a.btn:hover {
+        background: transparent;
+        color: #b18a45;
+        box-shadow: none;
+    }
+}
+/* PC版：ヒーローの左右を均等に配置 */
+@media (min-width: 768px) {
+    .sab-hero {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+        width: 100%;
+        max-width: 100%;
+        padding: 0 30px;
+        align-items: start;
+    }
+
+    .sab-left,
+    .sab-rigth {
+        width: 100%;
+        margin: 0;
+        text-align: center;
+    }
+
+    .sab-hero p {
+        width: 100%;
+        min-height: 70px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        margin: 0 0 15px;
+        line-height: 1.8;
+    }
+
+    .sab-left a,
+    .sab-rigth a {
+        display: block;
+        width: 100%;
+        margin: 0;
+    }
+
+    .sab-left img,
+    .sab-rigth img {
+        display: block;
+        width: 100%;
+        height: auto;
+        margin: 0;
+    }
+}
+/* フッター PC版：横並び */
+@media (min-width: 900px) {
+    .inner-flex {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .map-address {
+        flex-direction: row;
+        align-items: center;
+        gap: 15px;
+        width: auto;
+    }
+
+    .map-address iframe {
+        width: 280px;
+        height: 230px;
+        margin: 0;
+    }
+
+    footer .address {
+        width: auto;
+        font-size: 12px;
+        text-align: left;
+    }
+
+    footer .address p {
+        text-align: left;
+    }
+
+    .footer-center {
+        font-size: 12px;
+    }
+
+    .footer-ander ul {
+        flex-direction: row;
+        gap: 18px;
+    }
+
+    .footer-ander a {
+        font-size: 15px;
+    }
+}
+/* フッター PC版：文字を読みやすく整える */
+@media (min-width: 900px) {
+    .inner-flex {
+        gap: 30px;
+        align-items: center;
+    }
+
+    footer .address {
+        font-size: 14px;
+        letter-spacing: 1px;
+        line-height: 2;
+        text-align: left;
+    }
+
+    footer .address p {
+        margin: 3px 0;
+        text-align: left;
+    }
+
+    .footer-center {
+        font-size: 15px;
+        letter-spacing: 1px;
+        line-height: 2;
+        text-align: center;
+    }
+
+    .footer-item.time {
+        gap: 5px;
+    }
+
+    .footer-item.time p {
+        font-size: 15px;
+    }
+
+    .footer-ander ul {
+        gap: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .footer-ander a {
+        font-size: 16px;
+        letter-spacing: 1.5px;
+    }
+}
+/* フッター PC版：全体の横幅と配置を整える */
+@media (min-width: 900px) {
+    .inner-flex {
+        display: grid;
+        grid-template-columns: 1.7fr 0.8fr 1fr;
+        gap: 25px;
+        align-items: center;
+        justify-content: stretch;
+    }
+
+    .map-address {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 20px;
+        min-width: 0;
+    }
+
+    .map-address iframe {
+        width: 320px;
+        height: 190px;
+        flex-shrink: 0;
+        border-radius: 20px;
+    }
+
+    .footer-center {
+        text-align: center;
+    }
+
+    .footer-ander ul {
+        justify-content: center;
+        gap: 14px;
+        flex-wrap: wrap;
+    }
+}
+/* フッター PC版：住所とナビの調整 */
+@media (min-width: 900px) {
+    .inner-flex {
+        grid-template-columns: 2.4fr 0.8fr 1fr;
+    }
+
+    .map-address {
+        min-width: 0;
+    }
+
+    .map-address .address {
+        flex: 1;
+        min-width: 280px;
+    }
+
+    footer .address {
+        color: #4a2118;
+        font-size: 14px;
+        letter-spacing: 1px;
+        line-height: 2;
+    }
+
+    footer .address p {
+        overflow-wrap: normal;
+        word-break: normal;
+    }
+
+    .footer-ander a {
+        color: #4a2118;
+        font-weight: 600;
+    }
+
+    .footer-ander a:hover {
+        color: #fff1d2;
+    }
+}
+
+/* 中間サイズ：メイン部分の表示調整 */
+@media (min-width: 480px) and (max-width: 767px) {
+    /* ヒーロー画像 */
+    .hero img {
+        display: block;
+        width: min(80%, 380px);
+        height: auto;
+        margin: 0 auto;
+    }
+
+    /* 左右の紹介画像 */
+    .sab-left a,
+    .sab-rigth a {
+        display: block;
+        width: 100%;
+        margin: 0;
+    }
+
+    .sab-left img,
+    .sab-rigth img {
+        display: block;
+        width: min(100%, 420px);
+        height: auto;
+        margin: 0 auto;
+    }
+
+    /* Food Menu */
+    .cofee {
+        width: 100%;
+        margin: 0;
+        padding: 0 15px;
+    }
+
+    .cofee-left img {
+        display: block;
+        width: min(100%, 420px);
+        height: auto;
+        margin: 30px auto 0;
+    }
+
+    .cofee-rigft {
+        width: 100%;
+        margin: 0;
+    }
+
+    .cofee-rigft .cofee-item {
+        width: 100%;
+    }
+
+    .cofee-rigft img {
+        display: block;
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+}
+/* 中間サイズ：ヒーロー見出し */
+@media (min-width: 480px) and (max-width: 767px) {
+    .hero h2 {
+        font-size: clamp(20px, 4.5vw, 28px);
+        letter-spacing: 2px;
+        padding: 30px 10px;
+        line-height: 1.8;
+    }
+}
+
+/* ポートフォリオへ戻るボタン */
+.portfolio-back {
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.portfolio-back a {
+    position: relative;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    min-width: 190px;
+    padding: 10px 22px;
+    color: #f5dfb0;
+    background: linear-gradient(135deg, #3b2618, #57391f);
+    border: 1px solid #c99b42;
+    border-radius: 3px;
+    text-decoration: none;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 15px;
+    letter-spacing: 1.5px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+    transition: all 0.35s ease;
+}
+
+.back-arrow {
+    font-size: 20px;
+    transition: transform 0.35s ease;
+}
+
+.back-caption {
+    font-family: "Noto Serif JP", serif;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.portfolio-back a::after {
+    content: "✿";
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%) scale(0.5);
+    color: #ffb6c9;
+    font-size: 18px;
+    opacity: 0;
+    transition: all 0.35s ease;
+}
+
+.portfolio-back a:hover {
+    color: #fff8dc;
+    background: linear-gradient(135deg, #80542d, #a4773e);
+    border-color: #f5d88a;
+    box-shadow: 0 0 18px rgba(201, 155, 66, 0.55);
+    transform: translateY(-4px);
+}
+
+.portfolio-back a:hover .back-arrow {
+    transform: translateX(-5px);
+}
+
+.portfolio-back a:hover::after {
+    opacity: 1;
+    transform: translateY(-50%) scale(1.2) rotate(20deg);
+}
+
+.portfolio-back a:active {
+    transform: translateY(-1px);
+}
+
+#siteNav ul li a.btn:hover {
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+/* ハンバーガーメニューのホバー演出 */
+.site-header .menu-button {
+    cursor: pointer;
+}
+
+/* 3本線だけを動かす */
+.site-header .menu-button span {
+    transition:
+        background-color 0.3s ease,
+        width 0.3s ease;
+}
+
+.site-header .menu-button:hover span {
+    background-color: #c99b42;
+}
+
+.site-header .menu-button:hover span:nth-child(2) {
+    width: 18px;
+}
+
+/* キーボード操作時 */
+.site-header .menu-button:focus-visible {
+    outline: 2px solid #c99b42;
+    outline-offset: 5px;
+}
+
+/* 3本線の色と動き */
+.menu-button span {
+    transition:
+        background-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.menu-button:hover span {
+    background-color: #c99b42;
+}
+
+/* クリック時 */
+.menu-button:active {
+    transform: scale(0.95);
+}
+
+/* キーボード操作時 */
+.menu-button:focus-visible {
+    outline: 2px solid #c99b42;
+    outline-offset: 5px;
+}
+
+/* Reservationの背景色を統一 */
+.site-header nav#siteNav a.btn {
+    background: transparent;
+    color: #68452e;
+    box-shadow: none;
+}
+
+/* Reservationホバー */
+.site-header nav#siteNav a.btn:hover {
+    background: transparent;
+    color: #b18a45;
+    box-shadow: none;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+/* 予約フォームの戻るボタン */
+.reservation-back {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 10px 15px 35px;
+}
+
+.reservation-back a {
+    display: block;
+    width: 260px;
+    padding: 13px;
+    text-align: center;
+    text-decoration: none;
+    font-family: "Zen Antique", serif;
+    font-size: 14px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+/* ホームへ戻る */
+.home-back {
+    color: #5b2424;
+    background: #f7ead5;
+    border: 1px solid #8b5a4a;
+}
+
+.home-back:hover {
+    background: #e6d1ae;
+}
+
+/* ポートフォリオへ戻る */
+.portfolio-back-link {
+    color: #fff8e9;
+    background: #5b2424;
+    border: 2px solid #c9a875;
+}
+
+.portfolio-back-link:hover {
+    background: #8b5a4a;
+}
+
+/* スマホ版：ハンバーガーメニューを見やすくする */
+@media (max-width: 767px) {
+    .site-header nav#siteNav {
+        position: absolute;
+        top: 100%;
+        right: 10px;
+        left: auto;
+        width: 220px;
+        padding: 20px 15px;
+
+        background: #f7ead5;
+        border: 1px solid #c9a875;
+        border-radius: 12px;
+        box-shadow: 0 5px 15px rgba(91, 36, 36, 0.2);
+
+        z-index: 1001;
+    }
+
+    .site-header nav#siteNav ul {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+    }
+
+    .site-header nav#siteNav ul li {
+        width: 100%;
+        text-align: center;
+    }
+
+    .site-header nav#siteNav ul li a {
+        display: block;
+        padding: 10px;
+        font-family: "Cormorant Garamond", serif;
+        font-size: 19px;
+        color: #5b2424;
+    }
+
+    /* Reservationもほかのナブと統一 */
+    .site-header nav#siteNav a.btn {
+        background: transparent;
+        color: #5b2424;
+        padding: 10px;
+        top: 0;
+        box-shadow: none;
+    }
+
+    /* タップ時の色 */
+    .site-header nav#siteNav a:active {
+        color: #b18a45;
+        background: #efe0c5;
+    }
+}
+
+/* 予約フォーム：スマホ用戻るボタン修正 */
+@media (max-width: 767px) {
+    .reservation-back {
+        width: 100%;
+        padding: 15px 10px 30px;
+        gap: 15px;
+    }
+
+    .reservation-back a {
+        width: min(300px, 100%);
+        max-width: 100%;
+        box-sizing: border-box;
+        padding: 14px 8px;
+        font-size: 13px;
+        white-space: nowrap;
+        text-align: center;
+        border-radius: 30px;
+    }
+
+    /* カフェのホームへ戻る */
+    .reservation-back .home-back {
+        background: #5b3824;
+        color: #fff8e9;
+        border: 2px solid #c9a875;
+    }
+
+    /* ポートフォリオへ戻る */
+    .reservation-back .portfolio-back-link {
+        background: #5b2424;
+        color: #fff8e9;
+        border: 2px solid #c9a875;
+    }
+
+    .reservation-back a:active {
+        background: #8b5a4a;
+        color: #fff8e9;
+    }
+}
+
+/* スマホ：メニューを開いたら下のコンテンツを押し下げる */
+@media (max-width: 767px) {
+    .site-header {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .site-header nav#siteNav.active {
+        position: static;
+        flex-basis: 100%;
+        width: 100%;
+        margin-top: 10px;
+        padding: 15px;
+
+        background: #f7ead5;
+        border: 1px solid #c9a875;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(91, 36, 36, 0.15);
+
+        transform: none;
+    }
+
+    .site-header nav#siteNav.active ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .site-header nav#siteNav.active ul li {
+        width: 100%;
+        text-align: center;
+    }
+
+    .site-header nav#siteNav.active ul li a {
+        display: block;
+        padding: 8px;
+        font-size: 19px;
+    }
+}
+
+/* =================================
+   予約完了ページの仕上げ
+================================= */
+
+.thank-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    height: auto;
+    padding: 45px 20px;
+    box-sizing: border-box;
+    background-size: cover;
+    background-position: center;
+}
+
+.thank-you h2 {
+    font-size: 30px;
+    text-align: center;
+    letter-spacing: 3px;
+    padding: 15px 0;
+}
+
+.message-thank {
+    width: 100%;
+    max-width: 680px;
+    margin: 35px auto;
+}
+
+.message-thank p {
+    font-family: "Zen Antique", serif;
+    color: #5b2424;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    line-height: 2.2;
+    text-align: center;
+    margin: 15px 0;
+}
+
+/* 戻るボタン */
+.thank-back {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    width: 100%;
+    margin-top: 25px;
+}
+
+.thank-back a {
+    display: block;
+    width: min(320px, 100%);
+    box-sizing: border-box;
+    padding: 14px 10px;
+    text-align: center;
+    text-decoration: none;
+    font-family: "Zen Antique", serif;
+    font-size: 14px;
+    border-radius: 30px;
+    transition: background-color 0.3s ease;
+}
+
+.thank-home {
+    background: #e6b15b;
+    color: #5b2424;
+    border: 1px solid #b18a45;
+}
+
+.thank-portfolio {
+    background: #5b2424;
+    color: #fff8e9;
+    border: 2px solid #c9a875;
+}
+
+.thank-back a:hover {
+    background: #8b5a4a;
+    color: #fff8e9;
+}
+
+/* スマホ版 */
+@media (max-width: 767px) {
+    .thank-form {
+        padding: 35px 20px 50px;
+        min-height: 100vh;
+    }
+
+    .thank-you h2 {
+        font-size: 26px;
+        letter-spacing: 2px;
+    }
+
+    .message-thank {
+        width: 100%;
+        margin: 30px auto;
+    }
+
+    .message-thank p {
+        font-size: 14px;
+        letter-spacing: 0.5px;
+        line-height: 2.1;
+        margin-bottom: 18px;
+        overflow-wrap: anywhere;
+    }
+
+    .thank-back {
+        margin-top: 20px;
+        gap: 15px;
+    }
+
+    .thank-back a {
+        font-size: 13px;
+        padding: 13px 8px;
+    }
+}
+
+/* =================================
+   Thankyouページ スマホ最終調整
+================================= */
+
+@media screen and (max-width: 767px) {
+    /* メッセージ全体 */
+    .message-thank {
+        width: 100%;
+        max-width: 100%;
+        margin: 25px auto;
+        padding: 0 5px;
+        box-sizing: border-box;
+    }
+
+    /* 文章を読みやすくする */
+    .message-thank p {
+        width: 100%;
+        font-size: 13px;
+        letter-spacing: 0;
+        line-height: 2.2;
+        text-align: left;
+        overflow-wrap: break-word;
+        word-break: normal;
+        margin: 18px 0;
+    }
+
+    /* 戻るボタン */
+    .thank-back {
+        width: 100%;
+        gap: 15px;
+        margin-top: 25px;
+    }
+
+    .thank-back a {
+        width: 100%;
+        max-width: 300px;
+        padding: 15px 8px;
+        font-size: 13px;
+        font-weight: bold;
+        white-space: nowrap;
+        text-align: center;
+    }
+
+    /* カフェホームへ戻る */
+    .thank-home {
+        background: #8b5a3a;
+        color: #fff8e9;
+        border: 2px solid #c9a875;
+    }
+
+    /* ポートフォリオへ戻る */
+    .thank-portfolio {
+        background: #5b2424;
+        color: #fff8e9;
+        border: 2px solid #c9a875;
+    }
+}
+
+/* =================================
+   予約完了ページ 最終調整
+================================= */
+
+/* PC・スマホ共通：文章 */
+.message-thank {
+    width: 100%;
+    max-width: 680px;
+    margin: 35px auto;
+    padding: 0 15px;
+}
+
+.message-thank p {
+    font-size: 16px;
+    line-height: 2.4;
+    letter-spacing: 1px;
+    overflow-wrap: normal;
+    word-break: normal;
+}
+
+/* 上のカフェへ戻るボタン */
+.thank-home {
+    background: #70432d;
+    color: #fff8e9;
+    border: 2px solid #c9a875;
+    font-weight: bold;
+}
+
+/* 下のポートフォリオへ戻るボタン */
+.thank-portfolio {
+    background: #5b2424;
+    color: #fff8e9;
+    border: 2px solid #c9a875;
+    font-weight: bold;
+}
+
+/* スマホ専用 */
+@media screen and (max-width: 767px) {
+    .thank-form {
+        padding: 35px 20px 45px;
+    }
+
+    .message-thank {
+        width: 100%;
+        padding: 0 5px;
+        margin: 20px auto 30px;
+    }
+
+    .message-thank p {
+        font-size: 14px;
+        line-height: 2.3;
+        letter-spacing: 0;
+        text-align: left;
+    }
+
+    .thank-back {
+        width: 100%;
+        gap: 15px;
+        margin-top: 20px;
+    }
+
+    .thank-back a {
+        width: 100%;
+        max-width: 300px;
+        padding: 14px 10px;
+        font-size: 13px;
+        white-space: normal;
+        line-height: 1.8;
+        text-align: center;
+    }
+}
+
+/* 予約フォーム：PC用戻るボタン調整 */
+@media screen and (min-width: 768px) {
+    .reservation-back a.home-back {
+        width: 380px;
+        max-width: 100%;
+        box-sizing: border-box;
+        white-space: nowrap;
+        padding: 16px 10px;
+        font-size: 14px;
+        background: #5b3824;
+        color: #fff8e9;
+        border: 2px solid #c9a875;
+    }
+
+    .reservation-back a.portfolio-back-link {
+        width: 320px;
+        white-space: nowrap;
+    }
+}

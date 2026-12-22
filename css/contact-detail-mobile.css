@@ -1,0 +1,400 @@
+/* =====================================
+   Contact detail：スマホ版
+   768px以下
+===================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #080303;
+    color: #fff0c2;
+    font-family: sans-serif;
+}
+
+/* ヘッダー */
+.detail-header {
+    min-height: 65px;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #080303;
+    border-bottom: 1px solid #8c642d;
+}
+
+.detail-logo {
+    color: #e9bd60;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* ハンバーガーボタン */
+.menu-button {
+    width: 42px;
+    height: 38px;
+    padding: 7px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    background: transparent;
+    border: 1px solid #c99b42;
+    border-radius: 6px;
+}
+
+.menu-button span {
+    width: 100%;
+    height: 2px;
+    background: #e9bd60;
+}
+
+/* ナビゲーション */
+.header-nav {
+    display: none;
+}
+
+.header-nav.open {
+    display: flex;
+    position: absolute;
+    top: 65px;
+    right: 0;
+    z-index: 10;
+    width: 100%;
+    padding: 20px;
+    flex-direction: column;
+    gap: 18px;
+    background: #180706;
+    border-bottom: 1px solid #c99b42;
+}
+
+.header-nav a {
+    color: #fff0c2;
+    text-decoration: none;
+}
+
+/* メイン */
+.contact-main {
+    min-height: calc(100svh - 65px);
+    padding: 35px 18px 45px;
+    background: #080303;
+}
+
+.contact-content {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* タイトル */
+.contact-content h1 {
+    margin: 0;
+    color: #e9bd60;
+    font-size: 38px;
+    text-align: center;
+    letter-spacing: 3px;
+}
+
+.contact-subtitle {
+    margin: 8px 0 30px;
+    color: #e9bd60;
+    font-size: 16px;
+    text-align: center;
+}
+
+/* 準備中のお知らせ */
+.contact-notice {
+    margin-bottom: 30px;
+    padding: 22px 16px;
+    text-align: center;
+    background: rgba(65, 15, 12, 0.7);
+    border: 1px solid #c99b42;
+    border-radius: 12px;
+}
+
+.contact-notice h2 {
+    margin: 0 0 15px;
+    color: #e9bd60;
+    font-size: 19px;
+}
+
+.contact-notice p {
+    margin: 8px 0;
+    color: #fff0c2;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* フォームエリア */
+.contact-form-area {
+    padding: 18px 13px;
+    background: rgba(35, 5, 5, 0.92);
+    border: 1px solid #c99b42;
+    border-radius: 12px;
+}
+
+.contact-form-area h2 {
+    margin: 0 0 25px;
+    color: #e9bd60;
+    font-size: 20px;
+    text-align: center;
+}
+
+/* 入力項目 */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.contact-form label {
+    margin-top: 10px;
+    color: #fff0c2;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.contact-form label span {
+    margin-left: 6px;
+    color: #ffb6c9;
+    font-size: 11px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 9px;
+    color: #fff0c2;
+    background: #321713;
+    border: 1px solid #98734a;
+    border-radius: 6px;
+    font: inherit;
+    opacity: 0.7;
+}
+
+.contact-form input:disabled,
+.contact-form textarea:disabled {
+    cursor: not-allowed;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+/* 戻るボタン */
+.contact-back-button {
+    position: relative;
+    display: block;
+    width: fit-content;
+    margin: 35px auto 0;
+    padding: 12px 32px;
+    color: #fff0c2;
+    text-decoration: none;
+    background: #74120f;
+    border: 2px solid #e9bd60;
+    border-radius: 40px;
+    transition: 0.3s ease;
+}
+
+.contact-back-button:hover {
+    color: #fff8dc;
+    background: linear-gradient(135deg, #a52a20, #7b100c, #a52a20);
+    border-color: #ffe08a;
+    box-shadow: 0 0 14px rgba(255, 210, 100, 0.7);
+}
+
+.contact-back-button::after {
+    content: "✿";
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%) scale(0.7);
+    color: #ffb6c9;
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+.contact-back-button:hover::after {
+    opacity: 1;
+    transform: translateY(-50%) scale(1.2) rotate(20deg);
+}
+
+/* =================================
+   Contact：桜の簪風ハンバーガーメニュー
+================================= */
+
+.detail-header .menu-button span {
+    position: relative;
+    background: #e8c477;
+    transition: all 0.4s ease;
+}
+
+/* 三本線の右端に桜の花 */
+.detail-header .menu-button span::after {
+    content: "✿";
+    position: absolute;
+    right: -14px;
+    top: -9px;
+    color: #e9a0b5;
+    font-size: 13px;
+    line-height: 1;
+    transition: all 0.6s ease;
+}
+
+/* ホバー時：金色を輝かせる */
+.detail-header .menu-button:hover span {
+    background: #ffd978;
+    box-shadow: 0 0 7px #e8c477;
+}
+
+/* ホバー時：桜を濃いピンクに */
+.detail-header .menu-button:hover span::after {
+    color: #ff8fb5;
+    text-shadow:
+        0 0 5px #ff8fb5,
+        0 0 10px #e8c477;
+    transform: rotate(45deg) scale(1.3);
+}
+
+/* メニューを開いたとき */
+.detail-header .menu-button[aria-expanded="true"] span:nth-child(1) {
+    transform: translateY(7.5px) rotate(45deg);
+}
+
+.detail-header .menu-button[aria-expanded="true"] span:nth-child(2) {
+    opacity: 0;
+}
+
+.detail-header .menu-button[aria-expanded="true"] span:nth-child(3) {
+    transform: translateY(-7.5px) rotate(-45deg);
+}
+
+/* 開いたときも桜を輝かせる */
+.detail-header .menu-button[aria-expanded="true"] span::after {
+    color: #ff8fb5;
+    text-shadow: 0 0 8px #ff8fb5;
+    transform: rotate(90deg) scale(1.2);
+}
+
+/* =================================
+   Contact：桜の簪 ホバーアニメーション
+================================= */
+
+/* ボタン全体 */
+.detail-header .menu-button {
+    transition: transform 0.3s ease;
+}
+
+/* ホバー時に少し大きく */
+.detail-header .menu-button:hover {
+    transform: scale(1.08);
+}
+
+/* 三本線が左右に動く */
+.detail-header .menu-button:hover span:nth-child(1) {
+    transform: translateX(-4px);
+}
+
+.detail-header .menu-button:hover span:nth-child(2) {
+    transform: translateX(4px);
+}
+
+.detail-header .menu-button:hover span:nth-child(3) {
+    transform: translateX(-4px);
+}
+
+/* 桜の花が輝く */
+.detail-header .menu-button:hover span::after {
+    color: #ff8fb5;
+    text-shadow:
+        0 0 5px #ff8fb5,
+        0 0 10px #e8c477;
+    transform: rotate(45deg) scale(1.3);
+}
+
+/* =================================
+   Contact：ナビゲーションの開閉アニメーション
+================================= */
+
+.detail-header .header-nav {
+    transition:
+        opacity 0.4s ease,
+        transform 0.4s ease;
+}
+
+/* ナビを開いたとき */
+.detail-header .header-nav.open a {
+    animation: contactMenuIn 0.5s ease both;
+}
+
+.detail-header .header-nav.open a:nth-child(2) {
+    animation-delay: 0.08s;
+}
+
+.detail-header .header-nav.open a:nth-child(3) {
+    animation-delay: 0.16s;
+}
+
+.detail-header .header-nav.open a:nth-child(4) {
+    animation-delay: 0.24s;
+}
+
+.detail-header .header-nav.open a:nth-child(5) {
+    animation-delay: 0.32s;
+}
+
+@keyframes contactMenuIn {
+    from {
+        opacity: 0;
+        transform: translateY(-6px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ナビゲーションのホバー演出 */
+.detail-header .header-nav a {
+    color: #e8c477;
+    text-decoration: none;
+    transition:
+        color 0.3s ease,
+        text-shadow 0.3s ease,
+        transform 0.3s ease;
+}
+.detail-header .header-nav a {
+    position: relative;
+    color: #e8c477;
+    text-decoration: none;
+    transition:
+        color 0.3s ease,
+        text-shadow 0.3s ease,
+        transform 0.3s ease;
+}
+
+/* ホバー時 */
+.detail-header .header-nav a:hover {
+    color: #ffb6c9;
+    text-shadow: 0 0 8px rgba(255, 182, 201, 0.8);
+    transform: translateX(5px);
+}
+
+/* 下線の演出 */
+.detail-header .header-nav a::after {
+    content: "";
+    position: absolute;
+    left: 10px;
+    bottom: 5px;
+    width: 0;
+    height: 1px;
+    background: #ffb6c9;
+    transition: width 0.3s ease;
+}
+
+.detail-header .header-nav a:hover::after {
+    width: 70px;
+}

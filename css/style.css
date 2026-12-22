@@ -3561,3 +3561,15 @@ body {
         border-top: 6px solid #080403 !important;
     }
 }
+/* PC版：フッターの縦幅をコンパクトに調整 */
+@media screen and (min-width: 901px) {
+    .site-footer {
+        padding: 10px 30px 8px !important;
+    }
+
+    .site-footer .footer-nav {
+        margin-top: 5px !important;
+        padding: 5px 0 4px !important;
+    }
+}
+
